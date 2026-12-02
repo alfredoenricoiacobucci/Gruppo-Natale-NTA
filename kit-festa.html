@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Festa NTA</title>
+<style>
+  :root{
+    --ink:#1d1b19; --muted:#6b645c; --line:#e3ddd4; --bg:#fbf9f5; --card:#fff;
+    --rosso:#c8102e; --verde:#1f7a4d; --oro:#c99a2e; --blu:#2457a6;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"Helvetica Neue",Arial,sans-serif}
+  main{max-width:820px;margin:0 auto;padding:32px 16px 64px}
+  h1{font-size:34px;line-height:1.1;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 24px}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+  nav a{font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;background:var(--card)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:24px}
+  h2{font-size:22px;margin:0 0 16px}
+  h3{font-size:17px;margin:20px 0 8px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:13px;color:var(--muted);font-weight:600}
+  ul,ol{padding-left:20px;margin:8px 0}
+  li{margin:4px 0}
+  .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;color:#fff}
+  .r{background:var(--rosso)} .v{background:var(--verde)} .o{background:var(--oro)} .b{background:var(--blu)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .box{border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+  .box b{display:block;margin-bottom:2px}
+  .pts{color:var(--muted);font-size:14px}
+  .cut{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+  .cut div{border:1.5px dashed var(--muted);border-radius:6px;padding:14px 10px;text-align:center;font-weight:600}
+  .blank td{height:34px}
+  @media print{
+    body{background:#fff} nav{display:none}
+    section{border:none;padding:0;break-before:page} section:first-of-type{break-before:auto}
+    .tag{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>La Fabbrica di Natale</h1>
+<p class="sub">21 dicembre · circa 100 persone · 4 squadre · 5 ore</p>
+
+<nav>
+  <a href="#scaletta">Scaletta</a><a href="#squadre">Squadre</a><a href="#missioni">Missioni</a>
+  <a href="#film">Film</a><a href="#silenzioso">Scalpo silenzioso</a><a href="#torneo">Torneo</a>
+  <a href="#finale">Grande scalpo</a><a href="#classifica">Classifica</a><a href="#materiali">Materiali</a>
+</nav>
+
+<section id="scaletta">
+<h2>Scaletta</h2>
+<table>
+<tr><th>Ora</th><th>Cosa</th><th>Durata</th></tr>
+<tr><td>16:00</td><td>Apertura, squadre, mollette · parte lo scalpo silenzioso</td><td>15'</td></tr>
+<tr><td>16:15</td><td>Missioni a tempo</td><td>60'</td></tr>
+<tr><td>17:15</td><td>Cortometraggio di Natale</td><td>90'</td></tr>
+<tr><td>18:45</td><td>Pausa cibo · i montatori finiscono</td><td>30'</td></tr>
+<tr><td>19:15</td><td>Torneo di scalpo</td><td>75'</td></tr>
+<tr><td>20:30</td><td>Grande scalpo finale</td><td>10'</td></tr>
+<tr><td>20:40</td><td>Prima dei film · premiazione</td><td>30'</td></tr>
+<tr><td>21:10</td><td>Fine</td><td></td></tr>
+</table>
+<h3>Staff (non gioca)</h3>
+<ul>
+<li>1 presentatore</li><li>1 cronometrista</li><li>2 arbitri</li>
+<li>3 giudici</li><li>1 regia: proiettore, musica, classifica</li>
+</ul>
+</section>
+
+<section id="squadre">
+<h2>Squadre</h2>
+<p>25 persone a squadra, estratte a sorte all'ingresso.</p>
+<p><span class="tag r">Rosso</span> <span class="tag v">Verde</span> <span class="tag o">Oro</span> <span class="tag b">Blu</span></p>
+<h3>Ogni squadra nomina subito</h3>
+<ul>
+<li>Capitano: parla con staff e arbitri</li>
+<li>Allenatore: guida il torneo</li>
+<li>Regista: guida il film</li>
+</ul>
+</section>
+
+<section id="missioni">
+<h2>Missioni a tempo · 60'</h2>
+<p>Busta con 6 missioni. La squadra si divide come vuole. Consegna: file nella cartella condivisa, nome <b>colore_missione</b>.</p>
+<p class="pts">Ogni missione: 5 punti fatta bene · 3 fatta · 0 non fatta. Max 30.</p>
+<div class="grid">
+<div class="box"><b>1. Stop-motion</b>Video di 30" fatto foto per foto. Tema: un oggetto del lab che diventa natalizio.</div>
+<div class="box"><b>2. Quadro vivente</b>Ricreate un'opera d'arte famosa con i vostri corpi. Una foto.</div>
+<div class="box"><b>3. Jingle del lab</b>Canzone di Natale suonata solo con oggetti del laboratorio. Video di 30".</div>
+<div class="box"><b>4. Albero impossibile</b>Albero di Natale alto almeno 1 metro, solo materiali di scarto.</div>
+<div class="box"><b>5. Indovina il prompt</b>5 immagini fatte con l'AI. Scrivete la frase che le ha create. Vince chi ci va più vicino.</div>
+<div class="box"><b>6. Cartolina del lab</b>Biglietto d'auguri con i nomi di tutta la squadra.</div>
+</div>
+</section>
+
+<section id="film">
+<h2>Cortometraggio di Natale · 90'</h2>
+<ul>
+<li>Durata: 3 minuti al massimo</li>
+<li>Il capitano pesca 1 genere, 1 oggetto, 1 frase</li>
+<li>Oggetto e frase devono comparire nel film</li>
+<li>Consegna entro le 19:15, file <b>colore_film</b></li>
+</ul>
+<p class="pts">Punti: giuria fino a 15 + pubblico (1º 15 · 2º 10 · 3º 5). Non si vota il proprio film.</p>
+<h3>Bigliettini da ritagliare · Generi</h3>
+<div class="cut"><div>Horror</div><div>Western</div><div>Documentario</div><div>Film muto</div><div>Musical</div><div>Fantascienza</div><div>Telenovela</div><div>Giallo</div></div>
+<h3>Oggetti</h3>
+<div class="cut"><div>Una prolunga</div><div>Un panettone</div><div>Una sedia da ufficio</div><div>Un cavo HDMI</div><div>Una calza</div><div>Un mouse</div><div>Una pianta</div><div>Un ombrello</div></div>
+<h3>Frasi</h3>
+<div class="cut"><div>«Questo l'ha fatto l'algoritmo»</div><div>«Hai spento il proiettore?»</div><div>«Non era nel preventivo»</div><div>«Babbo Natale non esiste… o sì?»</div><div>«Salva prima di chiudere»</div><div>«Siamo in diretta»</div><div>«È arte contemporanea»</div><div>«Ci vediamo l'anno prossimo»</div></div>
+</section>
+
+<section id="silenzioso">
+<h2>Scalpo silenzioso · tutta la sera</h2>
+<ul>
+<li>Ognuno ha 1 molletta del suo colore, dietro sulla maglia</li>
+<li>Si ruba senza correre e senza farsi vedere</li>
+<li>Se blocchi chi ci prova, la sua molletta è tua</li>
+<li>Vietato rubare a chi ha attrezzatura in mano</li>
+<li>In pausa durante torneo e premiazione</li>
+<li>Ogni molletta rubata: 1 punto alla squadra</li>
+</ul>
+</section>
+
+<section id="torneo">
+<h2>Torneo di scalpo · 75'</h2>
+<h3>Ruoli in squadra</h3>
+<table>
+<tr><td>8</td><td>In campo</td></tr>
+<tr><td>8</td><td>Panchinari</td></tr>
+<tr><td>1</td><td>Allenatore: formazione e cambi</td></tr>
+<tr><td>1</td><td>Capitano: unico che parla con l'arbitro</td></tr>
+<tr><td>4-5</td><td>Tifosi: striscione, coro, mascotte</td></tr>
+<tr><td>2</td><td>Telecronisti: commentano le partite degli altri</td></tr>
+<tr><td>1-2</td><td>Video: riprese per i replay</td></tr>
+</table>
+<h3>Regole</h3>
+<ul>
+<li>8 contro 8 · tempo unico di 5'</li>
+<li>Scalpo: fazzoletto dietro, almeno 30 cm fuori</li>
+<li>Chi perde lo scalpo esce · massimo 3 cambi</li>
+<li>Vince chi ha più giocatori con scalpo allo scadere</li>
+<li>Vietato spingere, trattenere, tenere lo scalpo con la mano</li>
+<li>Giallo = 1 minuto fuori · due gialli = espulso</li>
+</ul>
+<h3>Calendario</h3>
+<table>
+<tr><th>#</th><th>Partita</th><th>Risultato</th></tr>
+<tr><td>1</td><td><span class="tag r">Rosso</span> – <span class="tag v">Verde</span></td><td></td></tr>
+<tr><td>2</td><td><span class="tag o">Oro</span> – <span class="tag b">Blu</span></td><td></td></tr>
+<tr><td>3</td><td><span class="tag r">Rosso</span> – <span class="tag o">Oro</span></td><td></td></tr>
+<tr><td>4</td><td><span class="tag v">Verde</span> – <span class="tag b">Blu</span></td><td></td></tr>
+<tr><td>5</td><td><span class="tag r">Rosso</span> – <span class="tag b">Blu</span></td><td></td></tr>
+<tr><td>6</td><td><span class="tag v">Verde</span> – <span class="tag o">Oro</span></td><td></td></tr>
+<tr><td>7</td><td>3º posto: 3ª – 4ª</td><td></td></tr>
+<tr><td>8</td><td>Finale: 1ª – 2ª</td><td></td></tr>
+</table>
+<p class="pts">Gironi: vittoria 3 · pareggio 1 · sconfitta 0. Pari punti: più scalpi presi.</p>
+</section>
+
+<section id="finale">
+<h2>Grande scalpo finale · 10'</h2>
+<ul>
+<li>Regole classiche, tutti contro tutti</li>
+<li>10 giocatori per squadra in campo, gli altri tifano</li>
+<li>Chi perde lo scalpo esce, niente cambi</li>
+<li>Vince l'ultima squadra con almeno uno scalpo: 10 punti</li>
+</ul>
+</section>
+
+<section id="classifica">
+<h2>Classifica generale</h2>
+<table class="blank">
+<tr><th>Voce</th><th>Max</th><th><span class="tag r">R</span></th><th><span class="tag v">V</span></th><th><span class="tag o">O</span></th><th><span class="tag b">B</span></th></tr>
+<tr><td>Missioni</td><td>30</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Film</td><td>30</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Torneo (30·20·10·0)</td><td>30</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Grande scalpo</td><td>10</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Miglior tifo</td><td>5</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Mollette rubate</td><td>—</td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Totale</b></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+<h3>Premi</h3>
+<ul>
+<li>🏆 Coppa: prima in classifica generale</li>
+<li>🎬 Miglior film</li><li>📣 Miglior tifo</li><li>🎙️ Miglior telecronaca</li>
+<li>⭐ MVP: più scalpi nel torneo</li><li>🥷 Ladro silenzioso: più mollette rubate</li>
+</ul>
+</section>
+
+<section id="materiali">
+<h2>Materiali</h2>
+<table>
+<tr><td>Fazzoletti (rosso, verde, oro, blu)</td><td>30 per colore</td></tr>
+<tr><td>Mollette colorate</td><td>30 per colore</td></tr>
+<tr><td>Nastro per segnare il campo</td><td>1 rotolo</td></tr>
+<tr><td>Fischietti · cartellini gialli · cronometro</td><td>2 · 4 · 1</td></tr>
+<tr><td>Buste missioni + bigliettini film</td><td>4 + 24</td></tr>
+<tr><td>Materiali di scarto (cartone, tappi, cavi rotti…)</td><td>tanti</td></tr>
+<tr><td>Microfono · proiettore · casse</td><td>✓</td></tr>
+<tr><td>Cartella condivisa per i file</td><td>1</td></tr>
+<tr><td>Coppa + piccoli premi</td><td>1 + 5</td></tr>
+</table>
+<h3>Da preparare prima</h3>
+<ul>
+<li>5 immagini AI per «Indovina il prompt» (con le frasi segrete)</li>
+<li>Campo da gioco segnato a terra</li>
+<li>Modulo voto film per il pubblico (QR code)</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
