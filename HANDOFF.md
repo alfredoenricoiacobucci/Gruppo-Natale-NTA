@@ -17,7 +17,7 @@
 
 - Iniziali miniate: alfabeto francese del Walters Art Museum (Wikimedia), ritagliate a mano in `fonti/miniate/` (fonti in `FONTI.txt`). Draghi nel testo: Aldrovandi 1640 in `fonti/xilografie/d_*.jpg`; si inseriscono nel .md con `@@FIGURA file|Didascalia;file|Didascalia`.
 - Introduzioni dell'antologia: righe `@@INTRO ...` nel .md (testo in `strumenti/intro_antologia.py`). Dizionario italiano-valiriano: `strumenti/gen_itval.py` (lo ricava dalla Parte ottava).
-- Richiami a fondo pagina: `strumenti/custodi.swift` (sostituisce notes.swift).
+- Richiami a fondo pagina tolti su richiesta (custodi.swift resta ma make.sh non lo usa). Crenatura disattivata (font-kerning:none): con la crenatura Chrome mandava alcune righe oltre il margine.
 
 ## Cosa non ha funzionato
 - Note a margine in CSS: Chrome taglia ciò che esce dal riquadro del testo.
