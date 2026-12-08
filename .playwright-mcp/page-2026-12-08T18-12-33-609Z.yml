@@ -1,0 +1,1834 @@
+- generic [active] [ref=f6e1]:
+  - link "Jump to content" [ref=f6e2] [cursor=pointer]:
+    - /url: "#bodyContent"
+  - banner [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - navigation "Site" [ref=f6e6]:
+        - generic "Main menu" [ref=f6e7]:
+          - button "Main menu" [ref=f6e8] [cursor=pointer]
+          - generic [ref=f6e11]: Main menu
+          - option "Qafár af"
+          - option "Arbërisht"
+          - option "аԥсшәа"
+          - option "Abron"
+          - option "bahasa ambon"
+          - option "Acèh"
+          - option "Kwéyòl Sent Lisi"
+          - option "عراقي"
+          - option "адыгабзэ"
+          - option "адыгабзэ"
+          - option "تونسي / Tûnsî"
+          - option "تونسي"
+          - option "Tûnsî"
+          - option "Afrikaans"
+          - option "Aghem"
+          - option "Aanteegan an' Baabyuudan"
+          - option "Akan"
+          - option "Gegë"
+          - option "Alemannisch"
+          - option "алтай тил"
+          - option "አማርኛ"
+          - option "Pangcah"
+          - option "aragonés"
+          - option "Ænglisc"
+          - option "Obolo"
+          - option "अंगिका"
+          - option "شامي"
+          - option "العربية"
+          - option "ܐܪܡܝܐ"
+          - option "mapudungun"
+          - option "جازايرية"
+          - option "الدارجة"
+          - option "مصرى"
+          - option "অসমীয়া"
+          - option "American sign language"
+          - option "asturianu"
+          - option "Atikamekw"
+          - option "авар"
+          - option "Kotava"
+          - option "अवधी"
+          - option "Aymar aru"
+          - option "azərbaycanca"
+          - option "تۆرکجه"
+          - option "башҡортса"
+          - option "Tuki"
+          - option "Basa Bali"
+          - option "ᬩᬲᬩᬮᬶ"
+          - option "Boarisch"
+          - option "Basaa"
+          - option "žemaitėška"
+          - option "Bamum"
+          - option "Batak Toba"
+          - option "Batak Toba"
+          - option "Ghomála'"
+          - option "جهلسری بلوچی"
+          - option "wawle"
+          - option "Bikol Central"
+          - option "Bajau Sama"
+          - option "беларуская"
+          - option "беларуская (тарашкевіца)"
+          - option "беларуская (тарашкевіца)"
+          - option "Betawi"
+          - option "Bafut"
+          - option "ରେମସାମ୍"
+          - option "български"
+          - option "हरियाणवी"
+          - option "روچ کپتین بلوچی"
+          - option "भोजपुरी"
+          - option "भोजपुरी"
+          - option "Bislama"
+          - option "Banjar"
+          - option "Baka"
+          - option "Bakoko"
+          - option "Kom"
+          - option "ပအိုဝ်ႏဘာႏသာႏ"
+          - option "bamanankan"
+          - option "বাংলা"
+          - option "བོད་ཡིག"
+          - option "bòo pìkkà"
+          - option "বিষ্ণুপ্রিয়া মণিপুরী"
+          - option "بختیاری"
+          - option "Mka'a"
+          - option "brezhoneg"
+          - option "Bráhuí"
+          - option "bosanski"
+          - option "Batak Mandailing"
+          - option "Iriga Bicolano"
+          - option "Basa Ugi"
+          - option "ᨅᨔ ᨕᨘᨁᨗ"
+          - option "буряад"
+          - option "Medumba"
+          - option "català"
+          - option "Kaqchikel"
+          - option "Carolinian"
+          - option "Chavacano de Zamboanga"
+          - option "𑄌𑄋𑄴𑄟𑄳𑄦"
+          - option "閩東語 / Mìng-dĕ̤ng-ngṳ̄"
+          - option "閩東語（傳統漢字）"
+          - option "Mìng-dĕ̤ng-ngṳ̄ (Bàng-uâ-cê)"
+          - option "нохчийн"
+          - option "Cebuano"
+          - option "Chamoru"
+          - option "chinuk wawa"
+          - option "Chahta anumpa"
+          - option "ᏣᎳᎩ"
+          - option "Tsetsêhestâhese"
+          - option "کوردی"
+          - option "Hakha Chin"
+          - option "corsu"
+          - option "ϯⲙⲉⲧⲣⲉⲙⲛ̀ⲭⲏⲙⲓ"
+          - option "Capiceño"
+          - option "莆仙語 / Pó-sing-gṳ̂"
+          - option "莆仙语（简体）"
+          - option "莆仙語（繁體）"
+          - option "Pó-sing-gṳ̂ (Báⁿ-uā-ci̍)"
+          - option "Nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ"
+          - option "qırımtatarca"
+          - option "къырымтатарджа (Кирилл)"
+          - option "qırımtatarca (Latin)"
+          - option "tatarşa"
+          - option "čeština"
+          - option "kaszëbsczi"
+          - option "словѣньскъ / ⰔⰎⰑⰂⰡⰐⰠⰔⰍⰟ"
+          - option "чӑвашла"
+          - option "Cymraeg"
+          - option "dansk"
+          - option "dagbanli"
+          - option "Deutsch"
+          - option "Österreichisches Deutsch"
+          - option "Schweizer Hochdeutsch"
+          - option "Deutsch (Sie-Form)"
+          - option "Dagaare"
+          - option "Thuɔŋjäŋ"
+          - option "Zazaki"
+          - option "долган тыла"
+          - option "dolnoserbski"
+          - option "ଦେଶିଆ"
+          - option "Kadazandusun"
+          - option "डोटेली"
+          - option "Duala"
+          - option "ދިވެހިބަސް"
+          - option "ཇོང་ཁ"
+          - option "eʋegbe"
+          - option "Efịk"
+          - option "Emiliàn"
+          - option "Ελληνικά"
+          - option "emiliàn e rumagnòl"
+          - option "English" [selected]
+          - option "Canadian English"
+          - option "British English"
+          - option "American English"
+          - option "Esperanto"
+          - option "español"
+          - option "español de América Latina"
+          - option "español (formal)"
+          - option "eesti"
+          - option "Eton"
+          - option "Ejagham"
+          - option "euskara"
+          - option "Ewondo"
+          - option "estremeñu"
+          - option "فارسی"
+          - option "mfantse"
+          - option "Fulfulde"
+          - option "suomi"
+          - option "meänkieli"
+          - option "võro"
+          - option "Na Vosa Vakaviti"
+          - option "kvääni"
+          - option "Fe'fe'"
+          - option "føroyskt"
+          - option "fɔ̀ngbè"
+          - option "français"
+          - option "français cadien"
+          - option "arpetan"
+          - option "Nordfriisk"
+          - option "Oostfräisk"
+          - option "furlan"
+          - option "poor’íŋ belé’ŋ"
+          - option "Frysk"
+          - option "Gaeilge"
+          - option "Ga"
+          - option "Gagauz"
+          - option "贛語"
+          - option "赣语（简体）"
+          - option "贛語（繁體）"
+          - option "kréyòl Gwadloup"
+          - option "kriyòl gwiyannen"
+          - option "Gàidhlig"
+          - option "گوجری"
+          - option "गुज्जरी"
+          - option "galego"
+          - option "на̄ни"
+          - option "گیلکی"
+          - option "Avañe'ẽ"
+          - option "गोंयची कोंकणी / Gõychi Konknni"
+          - option "गोंयची कोंकणी"
+          - option "Gõychi Konknni"
+          - option "Bahasa Hulontalo"
+          - option "𐌲𐌿𐍄𐌹𐍃𐌺"
+          - option "Ghanaian Pidgin"
+          - option "Ἀρχαία ἑλληνικὴ"
+          - option "Alemannisch"
+          - option "ગુજરાતી"
+          - option "wayuunaiki"
+          - option "farefare"
+          - option "gungbe"
+          - option "Gaelg"
+          - option "Gbaya"
+          - option "Hausa"
+          - option "客家語 / Hak-kâ-ngî"
+          - option "客家语（简体）"
+          - option "客家語（繁體）"
+          - option "Hak-kâ-ngî (Pha̍k-fa-sṳ)"
+          - option "Hawaiʻi"
+          - option "עברית"
+          - option "हिन्दी"
+          - option "Fiji Hindi"
+          - option "Fiji Hindi"
+          - option "Ilonggo"
+          - option "kihunde"
+          - option "ہندکو"
+          - option "Hiri Motu"
+          - option "𑢹𑣉𑣉 𑣎𑣋𑣜"
+          - option "Ho"
+          - option "hrvatski"
+          - option "Hunsrik"
+          - option "hornjoserbsce"
+          - option "湘語"
+          - option "Kreyòl ayisyen"
+          - option "magyar"
+          - option "magyar (formal)"
+          - option "հայերեն"
+          - option "Արեւմտահայերէն"
+          - option "Otsiherero"
+          - option "interlingua"
+          - option "Jaku Iban"
+          - option "ibibio"
+          - option "Bahasa Indonesia"
+          - option "Interlingue"
+          - option "Igbo"
+          - option "Igala"
+          - option "ꆇꉙ"
+          - option "Iñupiatun"
+          - option "ᐃᓄᒃᑎᑐᑦ"
+          - option "inuktitut"
+          - option "Ilokano"
+          - option "гӀалгӀай"
+          - option "Ido"
+          - option "íslenska"
+          - option "Isu"
+          - option "medžuslovjansky"
+          - option "меджусловјанскы"
+          - option "medžuslovjansky"
+          - option "italiano"
+          - option "ᐃᓄᒃᑎᑐᑦ / inuktitut"
+          - option "日本語"
+          - option "Patois"
+          - option "la .lojban."
+          - option "jysk"
+          - option "Jawa"
+          - option "ꦗꦮ"
+          - option "ქართული"
+          - option "Qaraqalpaqsha"
+          - option "Taqbaylit"
+          - option "Karai-karai"
+          - option "Jju"
+          - option "адыгэбзэ"
+          - option "адыгэбзэ"
+          - option "Kabɩyɛ"
+          - option "Tyap"
+          - option "kabuverdianu"
+          - option "Kera"
+          - option "Kongo"
+          - option "Kumoring"
+          - option "गेम्येहाक़ गिपन"
+          - option "کھوار"
+          - option "Gĩkũyũ"
+          - option "Kırmancki"
+          - option "Kwanyama"
+          - option "хакас"
+          - option "ဖၠုံလိက်"
+          - option "қазақша"
+          - option "قازاقشا (تٴوتە)"
+          - option "قازاقشا (جۇنگو)"
+          - option "қазақша (кирил)"
+          - option "қазақша (Қазақстан)"
+          - option "qazaqşa (latın)"
+          - option "qazaqşa (Türkïya)"
+          - option "kalaallisut"
+          - option "ភាសាខ្មែរ"
+          - option "ಕನ್ನಡ"
+          - option "Yerwa Kanuri"
+          - option "한국어"
+          - option "조선말"
+          - option "перем коми"
+          - option "kanuri"
+          - option "къарачай-малкъар"
+          - option "Krio"
+          - option "Kinaray-a"
+          - option "karjal"
+          - option "کٲشُر"
+          - option "کٲشُر"
+          - option "कॉशुर"
+          - option "Bafia"
+          - option "Ripoarisch"
+          - option "စှီၤ"
+          - option "kurdî"
+          - option "کوردی (عەرەبی)"
+          - option "kurdî (latînî)"
+          - option "къумукъ"
+          - option "Kʋsaal"
+          - option "коми"
+          - option "kernowek"
+          - option "кыргызча"
+          - option "Latina"
+          - option "Ladino"
+          - option "Lëtzebuergesch"
+          - option "лакку"
+          - option "Nomaande"
+          - option "лезги"
+          - option "Lingua Franca Nova"
+          - option "Luganda"
+          - option "Limburgs"
+          - option "Ligure"
+          - option "Līvõ kēļ"
+          - option "Lampung Api"
+          - option "لەکی"
+          - option "Lakȟótiyapi"
+          - option "Ladin"
+          - option "lombard"
+          - option "lingála"
+          - option "Lamnso'"
+          - option "ລາວ"
+          - option "Silozi"
+          - option "لۊری شومالی"
+          - option "lietuvių"
+          - option "latgaļu"
+          - option "ciluba"
+          - option "Mizo ţawng"
+          - option "لئری دوٙمینی"
+          - option "latviešu"
+          - option "文言"
+          - option "Lazuri"
+          - option "Madhurâ"
+          - option "मगही"
+          - option "मैथिली"
+          - option "Basa Banyumasan"
+          - option "vùn màsànà"
+          - option "Maka"
+          - option "мокшень"
+          - option "Malagasy"
+          - option "Ebon"
+          - option "олык марий"
+          - option "Māori"
+          - option "Minangkabau"
+          - option "македонски"
+          - option "മലയാളം"
+          - option "монгол"
+          - option "manju gisun"
+          - option "manju gisun"
+          - option "ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ"
+          - option "ꯃꯤꯇꯩ ꯂꯣꯟ"
+          - option "ဘာသာမန်"
+          - option "молдовеняскэ"
+          - option "moore"
+          - option "मराठी"
+          - option "Mara"
+          - option "кырык мары"
+          - option "Bahasa Melayu"
+          - option "بهاس ملايو"
+          - option "Malti"
+          - option "Mundang"
+          - option "Baso Palembang"
+          - option "Mvskoke"
+          - option "Mirandés"
+          - option "မြန်မာဘာသာ"
+          - option "эрзянь"
+          - option "مازِرونی"
+          - option "Dorerin Naoero"
+          - option "Nāhuatl"
+          - option "閩南語 / Bân-lâm-gí"
+          - option "閩南語"
+          - option "閩南語（傳統漢字）"
+          - option "Bân-lâm-gí (Pe̍h-ōe-jī)"
+          - option "Bân-lâm-gí (Tâi-lô)"
+          - option "Napulitano"
+          - option "norsk bokmål"
+          - option "Plattdüütsch"
+          - option "Nedersaksies"
+          - option "नेपाली"
+          - option "नेपाल भाषा"
+          - option "Oshiwambo"
+          - option "Ngémba"
+          - option "Li Niha"
+          - option "కొలామి"
+          - option "Niuē"
+          - option "Nederlands"
+          - option "Nederlands (informeel)"
+          - option "Ngombala"
+          - option "Kwasio"
+          - option "nawdm"
+          - option "norsk nynorsk"
+          - option "Ngiemboon"
+          - option "Nda'nda'"
+          - option "norsk"
+          - option "ᨣᩤᩴᨾᩮᩬᩥᨦ"
+          - option "ногайша"
+          - option "Novial"
+          - option "ߒߞߏ"
+          - option "isiNdebele seSewula"
+          - option "Nouormand"
+          - option "Sesotho sa Leboa"
+          - option "Nupe"
+          - option "Diné bizaad"
+          - option "Chi-Chewa"
+          - option "runyankore"
+          - option "Orunyoro"
+          - option "Nyunga"
+          - option "occitan"
+          - option "Ojibwemowin"
+          - option "livvinkarjala"
+          - option "Oromoo"
+          - option "ଓଡ଼ିଆ"
+          - option "ирон"
+          - option "Wažáže íe"
+          - option "لسان عثمانى"
+          - option "ਪੰਜਾਬੀ"
+          - option "Pangasinan"
+          - option "Kapampangan"
+          - option "Papiamentu"
+          - option "Papiamento"
+          - option "Picard"
+          - option "Naijá"
+          - option "Deitsch"
+          - option "Plautdietsch"
+          - option "Pälzisch"
+          - option "पालि"
+          - option "Norfuk / Pitkern"
+          - option "polski"
+          - option "Piemontèis"
+          - option "پنجابی"
+          - option "Ποντιακά"
+          - option "Nawat"
+          - option "prūsiskan"
+          - option "پښتو"
+          - option "português"
+          - option "português do Brasil"
+          - option "pinayuanan"
+          - option "Runa Simi"
+          - option "Qatzijob\\ʼal"
+          - option "Runa shimi"
+          - option "Rumagnôl"
+          - option "Tarifit"
+          - option "ရခိုင်"
+          - option "rumantsch"
+          - option "romaňi čhib"
+          - option "kaalengo tšimb"
+          - option "romani čhib"
+          - option "ikirundi"
+          - option "română"
+          - option "armãneashti"
+          - option "tarandíne"
+          - option "руски"
+          - option "русский"
+          - option "русиньскый"
+          - option "armãneashti"
+          - option "Vlăheşte"
+          - option "Влахесте"
+          - option "Vlăheşte"
+          - option "мыхаӀбишды"
+          - option "Ikinyarwanda"
+          - option "मारवाड़ी"
+          - option "沖縄口"
+          - option "संस्कृतम्"
+          - option "саха тыла"
+          - option "Sasak"
+          - option "ᱥᱟᱱᱛᱟᱲᱤ"
+          - option "sardu"
+          - option "sicilianu"
+          - option "Scots"
+          - option "سنڌي"
+          - option "Sassaresu"
+          - option "کوردی خوارگ"
+          - option "davvisámegiella"
+          - option "davvisámegiella (Suoma bealde)"
+          - option "davvisámegiella (Norgga bealde)"
+          - option "davvisámegiella (Ruoŧa bealde)"
+          - option "Cmique Itom"
+          - option "Koyraboro Senni"
+          - option "Sängö"
+          - option "žemaitėška"
+          - option "srpskohrvatski / српскохрватски"
+          - option "српскохрватски (ћирилица)"
+          - option "srpskohrvatski (latinica)"
+          - option "Taclḥit"
+          - option "Taclḥit"
+          - option "ⵜⴰⵛⵍⵃⵉⵜ"
+          - option "တႆး"
+          - option "tacawit"
+          - option "tacawit"
+          - option "සිංහල"
+          - option "Simple English"
+          - option "кӣллт са̄мь кӣлл"
+          - option "bidumsámegiella"
+          - option "ubmejesámiengiälla"
+          - option "slovenčina"
+          - option "سرائیکی"
+          - option "سرائیکی"
+          - option "slovenščina"
+          - option "Schläsch"
+          - option "Gagana Samoa"
+          - option "åarjelsaemien"
+          - option "julevsámegiella"
+          - option "anarâškielâ"
+          - option "nuõrttsääʹmǩiõll"
+          - option "chiShona"
+          - option "Soomaaliga"
+          - option "shqip"
+          - option "српски / srpski"
+          - option "српски (ћирилица)"
+          - option "srpski (latinica)"
+          - option "Sranantongo"
+          - option "sardu campidanesu"
+          - option "mbia cheë"
+          - option "SiSwati"
+          - option "Sesotho"
+          - option "Seeltersk"
+          - option "себертатар"
+          - option "Sunda"
+          - option "svenska"
+          - option "ლუშნუ"
+          - option "Kiswahili"
+          - option "ꠍꠤꠟꠐꠤ"
+          - option "ślůnski"
+          - option "Sakizaya"
+          - option "தமிழ்"
+          - option "Tayal"
+          - option "ತುಳು"
+          - option "ᥖᥭᥰ ᥖᥬᥲ ᥑᥨᥒᥰ"
+          - option "తెలుగు"
+          - option "tetun"
+          - option "тоҷикӣ"
+          - option "тоҷикӣ"
+          - option "tojikī"
+          - option "ไทย"
+          - option "काेचिला थारु"
+          - option "ትግርኛ"
+          - option "ትግሬ"
+          - option "Türkmençe"
+          - option "Tagalog"
+          - option "tolışi"
+          - option "толыши"
+          - option "Setswana"
+          - option "lea faka-Tonga"
+          - option "toki pona"
+          - option "Tok Pisin"
+          - option "Tanapag"
+          - option "Türkçe"
+          - option "Ṫuroyo"
+          - option "Seediq"
+          - option "Xitsonga"
+          - option "татарча / tatarça"
+          - option "татарча"
+          - option "tatarça"
+          - option "Orutooro"
+          - option "chiTumbuka"
+          - option "Tunen"
+          - option "Twi"
+          - option "reo tahiti"
+          - option "тыва дыл"
+          - option "ⵜⴰⵎⴰⵣⵉⵖⵜ"
+          - option "удмурт"
+          - option "ئۇيغۇرچە / Uyghurche"
+          - option "ئۇيغۇرچە"
+          - option "Uyghurche"
+          - option "українська"
+          - option "اردو"
+          - option "oʻzbekcha / ўзбекча"
+          - option "ўзбекча"
+          - option "oʻzbekcha"
+          - option "Tshivenda"
+          - option "vèneto"
+          - option "vepsän kel’"
+          - option "Tiếng Việt"
+          - option "West-Vlams"
+          - option "Mainfränkisch"
+          - option "emakhuwa"
+          - option "Volapük"
+          - option "Vaďďa"
+          - option "võro"
+          - option "Vute"
+          - option "walon"
+          - option "wolaytta"
+          - option "Winaray"
+          - option "Pidgin (Cameroon)"
+          - option "Fakaʻuvea"
+          - option "waale"
+          - option "Wolof"
+          - option "吴语"
+          - option "吴语（简体）"
+          - option "吳語（正體）"
+          - option "Wyandot"
+          - option "хальмг"
+          - option "isiXhosa"
+          - option "მარგალური"
+          - option "saisiyat"
+          - option "Nugunu"
+          - option "Yambeta"
+          - option "Yangben"
+          - option "Yemba"
+          - option "ייִדיש"
+          - option "Yorùbá"
+          - option "Nhẽẽgatú"
+          - option "maaya t’aan"
+          - option "粵語"
+          - option "粵语（简体）"
+          - option "粵語（繁體）"
+          - option "Vahcuengh"
+          - option "Zeêuws"
+          - option "ⵜⴰⵎⴰⵣⵉⵖⵜ ⵜⴰⵏⴰⵡⴰⵢⵜ"
+          - option "tamaziɣt tanawayt"
+          - option "中文"
+          - option "文言"
+          - option "中文（中国大陆）"
+          - option "中文（简体）"
+          - option "中文（繁體）"
+          - option "中文（香港）"
+          - option "Bân-lâm-gú"
+          - option "中文（澳門）"
+          - option "中文（马来西亚）"
+          - option "中文（新加坡）"
+          - option "中文（臺灣）"
+          - option "粵語"
+          - option "isiZulu"
+      - link [ref=f6e12] [cursor=pointer]:
+        - /url: /wiki/Main_Page
+        - img "Wikimedia Commons" [ref=f6e15]
+    - generic [ref=f6e16]:
+      - search [ref=f6e17]:
+        - generic [ref=f6e20]:
+          - searchbox "Search Wikimedia Commons" [ref=f6e23]
+          - button "Search" [ref=f6e25]
+      - navigation "Personal tools" [ref=f6e26]:
+        - generic [ref=f6e27]:
+          - list [ref=f6e30]:
+            - listitem [ref=f6e31]:
+              - link "English" [ref=f6e32] [cursor=pointer]:
+                - /url: "#"
+          - list [ref=f6e37]:
+            - listitem [ref=f6e38]:
+              - link "Donate" [ref=f6e39] [cursor=pointer]:
+                - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=commons.wikimedia.org&uselang=en
+            - listitem [ref=f6e40]:
+              - link "Create account" [ref=f6e41] [cursor=pointer]:
+                - /url: /w/index.php?title=Special:CreateAccount&returnto=Main+Page
+            - listitem [ref=f6e42]:
+              - link "Log in" [ref=f6e43] [cursor=pointer]:
+                - /url: /w/index.php?title=Special:UserLogin&returnto=Main+Page
+  - generic [ref=f6e45]:
+    - generic [ref=f6e48]:
+      - link [ref=f6e50] [cursor=pointer]:
+        - /url: "#"
+      - text: View Wikimedia Commons in
+      - link "italiano" [ref=f6e52] [cursor=pointer]:
+        - /url: "#"
+    - main [ref=f6e55]:
+      - generic [ref=f6e57]:
+        - navigation "Namespaces" [ref=f6e59]:
+          - list [ref=f6e62]:
+            - listitem [ref=f6e63]:
+              - link "Main Page" [ref=f6e64] [cursor=pointer]:
+                - /url: /wiki/Main_Page
+            - listitem [ref=f6e66]:
+              - link "Discussion" [ref=f6e67] [cursor=pointer]:
+                - /url: /wiki/Talk:Main_Page
+        - generic [ref=f6e69]:
+          - navigation "Views" [ref=f6e70]:
+            - list [ref=f6e73]:
+              - listitem [ref=f6e74]:
+                - link "Read" [ref=f6e75] [cursor=pointer]:
+                  - /url: /wiki/Main_Page
+              - listitem [ref=f6e77]:
+                - link "View source" [ref=f6e78] [cursor=pointer]:
+                  - /url: /w/index.php?title=Main_Page&action=edit
+              - listitem [ref=f6e80]:
+                - link "View history" [ref=f6e81] [cursor=pointer]:
+                  - /url: /w/index.php?title=Main_Page&action=history
+          - navigation "Page tools" [ref=f6e83]:
+            - generic [ref=f6e84]:
+              - button "Tools" [ref=f6e85] [cursor=pointer]
+              - generic [ref=f6e88]: Tools
+      - navigation "Appearance" [ref=f6e91]:
+        - generic [ref=f6e93]:
+          - generic [ref=f6e94]:
+            - generic [ref=f6e95]: Appearance
+            - button "Hide Appearance" [ref=f6e96] [cursor=pointer]: hide
+          - generic [ref=f6e97]:
+            - generic [ref=f6e98]: Text
+            - list [ref=f6e100]:
+              - listitem [ref=f6e101]:
+                - generic [ref=f6e103]:
+                  - generic [ref=f6e104]:
+                    - radio "Small" [ref=f6e105]
+                    - generic [ref=f6e107]: Small
+                  - generic [ref=f6e109]:
+                    - radio "Standard" [checked] [ref=f6e110]
+                    - generic [ref=f6e112]: Standard
+                  - generic [ref=f6e114]:
+                    - radio "Large" [ref=f6e115]
+                    - generic [ref=f6e117]: Large
+          - generic [ref=f6e119]:
+            - generic [ref=f6e120]: Width
+            - list [ref=f6e122]:
+              - listitem [ref=f6e123]:
+                - generic [ref=f6e125]:
+                  - generic [ref=f6e126]:
+                    - radio "Standard" [checked] [ref=f6e127]
+                    - generic [ref=f6e129]: Standard
+                  - generic [ref=f6e131]:
+                    - radio "Wide" [ref=f6e132]
+                    - generic [ref=f6e134]: Wide
+          - generic [ref=f6e136]:
+            - generic [ref=f6e137]:
+              - text: Color
+              - generic [ref=f6e138]: (beta)
+            - list [ref=f6e140]:
+              - listitem [ref=f6e141]:
+                - generic [ref=f6e143]:
+                  - generic [ref=f6e144]:
+                    - radio "Automatic" [ref=f6e145]
+                    - generic [ref=f6e147]: Automatic
+                  - generic [ref=f6e149]:
+                    - radio "Light" [checked] [ref=f6e150]
+                    - generic [ref=f6e152]: Light
+                  - generic [ref=f6e154]:
+                    - radio "Dark" [ref=f6e155]
+                    - generic [ref=f6e157]: Dark
+      - generic "Main Page" [ref=f6e159]:
+        - generic [ref=f6e162]:
+          - generic [ref=f6e163]:
+            - generic [ref=f6e164]: Wikimedia Commons
+            - generic [ref=f6e165]:
+              - text: a collection of
+              - link "151,117,481" [ref=f6e166] [cursor=pointer]:
+                - /url: /wiki/Special:Statistics
+              - link "freely usable" [ref=f6e167] [cursor=pointer]:
+                - /url: /wiki/Commons:Reusing_content_outside_Wikimedia
+              - text: media files to which
+              - link "anyone can contribute" [ref=f6e168] [cursor=pointer]:
+                - /url: /wiki/Commons:Welcome
+          - list [ref=f6e169]:
+            - listitem [ref=f6e170]:
+              - link "Images" [ref=f6e171] [cursor=pointer]:
+                - /url: /wiki/Commons:Explore/Pictures
+            - listitem [ref=f6e172]:
+              - link "Videos" [ref=f6e173] [cursor=pointer]:
+                - /url: /wiki/Commons:Explore/Videos
+            - listitem [ref=f6e174]:
+              - link "Sounds" [ref=f6e175] [cursor=pointer]:
+                - /url: /wiki/Commons:Explore/Audio
+            - listitem [ref=f6e176]:
+              - link "3D Models" [ref=f6e177] [cursor=pointer]:
+                - /url: /wiki/Commons:Explore/3D
+            - listitem [ref=f6e178]:
+              - link "Upload" [ref=f6e179] [cursor=pointer]:
+                - /url: /wiki/Special:UploadWizard
+          - generic "Picture of the day" [ref=f6e181]:
+            - generic [ref=f6e183]:
+              - generic [ref=f6e184]:
+                - link [ref=f6e187] [cursor=pointer]:
+                  - /url: /wiki/File:2014_K%C5%82odzko,_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG
+                - generic [ref=f6e190]:
+                  - text: This stained-glass window from a church in
+                  - link "Kłodzko" [ref=f6e191] [cursor=pointer]:
+                    - /url: https://en.wikipedia.org/wiki/K%C5%82odzko
+                  - text: depicts the
+                  - link "Virgin Mary" [ref=f6e192] [cursor=pointer]:
+                    - /url: https://en.wikipedia.org/wiki/Virgin_Mary
+                  - text: as the
+                  - link "Immaculate Conception" [ref=f6e193] [cursor=pointer]:
+                    - /url: https://en.wikipedia.org/wiki/Immaculate_Conception
+                  - text: . Today is the
+                  - link "Feast of the Immaculate Conception" [ref=f6e194] [cursor=pointer]:
+                    - /url: https://en.wikipedia.org/wiki/Feast_of_the_Immaculate_Conception
+                  - text: in the
+                  - link "Latin Rite" [ref=f6e195] [cursor=pointer]:
+                    - /url: https://en.wikipedia.org/wiki/Latin_Church
+                  - text: of the
+                  - link "Catholic Church" [ref=f6e196] [cursor=pointer]:
+                    - /url: https://en.wikipedia.org/wiki/Catholic_Church
+                  - text: .
+              - list [ref=f6e198]:
+                - listitem [ref=f6e199]:
+                  - link "RSS feed" [ref=f6e200] [cursor=pointer]:
+                    - /url: https://commons.wikimedia.org/w/api.php?action=featuredfeed&feed=potd&feedformat=rss&language=en
+                  - text: ·
+                - listitem [ref=f6e201]:
+                  - link "Subscribe" [ref=f6e202] [cursor=pointer]:
+                    - /url: https://lists.wikimedia.org/mailman/listinfo/daily-image-l
+                  - text: ·
+                - listitem [ref=f6e203]:
+                  - link "Previous Pictures of the day" [ref=f6e204] [cursor=pointer]:
+                    - /url: /wiki/Special:MyLanguage/Commons:Picture_of_the_day
+          - generic "Media of the day" [ref=f6e205]:
+            - generic [ref=f6e207]:
+              - generic [ref=f6e208]:
+                - generic [ref=f6e211]:
+                  - button "Play audio" [ref=f6e212] [cursor=pointer]
+                  - generic [ref=f6e214] [cursor=pointer]:
+                    - generic [ref=f6e215]: "Duration: 1 minute and 0 seconds."
+                    - text: 1:00
+                - figure [ref=f6e216]:
+                  - link "File:(Brud-) Polska efter Janersa Per Hansa (Janissa Per Hansson) - SMV - SVA BB 5388 08.wav" [ref=f6e217] [cursor=pointer]:
+                    - /url: /wiki/File:(Brud-)_Polska_efter_Janersa_Per_Hansa_(Janissa_Per_Hansson)_-_SMV_-_SVA_BB_5388_08.wav
+                - text: Audio file of 1958 from the Swedish Performing Arts Agency
+                - link "Problems playing the file?" [ref=f6e221] [cursor=pointer]:
+                  - /url: /wiki/Commons:Media_help
+              - list [ref=f6e223]:
+                - listitem [ref=f6e224]:
+                  - link "RSS feed" [ref=f6e225] [cursor=pointer]:
+                    - /url: https://commons.wikimedia.org/w/api.php?action=featuredfeed&feed=motd&feedformat=rss&language=en
+                  - text: ·
+                - listitem [ref=f6e226]:
+                  - link "Previous Media of the day" [ref=f6e227] [cursor=pointer]:
+                    - /url: /wiki/Special:MyLanguage/Commons:Media_of_the_day
+          - generic "Participating" [ref=f6e228]:
+            - generic [ref=f6e230]:
+              - generic [ref=f6e231]:
+                - link [ref=f6e233] [cursor=pointer]:
+                  - /url: /wiki/Special:UserLogin
+                  - button "Log in" [ref=f6e234]
+                - link [ref=f6e236] [cursor=pointer]:
+                  - /url: /wiki/Special:UserLogin/signup
+                  - button "Create account" [ref=f6e237]
+              - generic [ref=f6e238]:
+                - term [ref=f6e239]: Browsing?
+                - definition [ref=f6e240]:
+                  - text: Please use the search box at the top of this page or
+                  - link "the links to the right" [ref=f6e243] [cursor=pointer]:
+                    - /url: "#Content"
+                  - text: . Feel free to subscribe to our
+                  - link "syndicated feeds" [ref=f6e244] [cursor=pointer]:
+                    - /url: /wiki/Commons:Feeds
+                  - text: .
+                - term [ref=f6e245]: Using?
+                - definition [ref=f6e246]:
+                  - text: To fulfill the free license requirements, please read our
+                  - link "Reuse" [ref=f6e247] [cursor=pointer]:
+                    - /url: /wiki/Commons:Reusing_content_outside_Wikimedia
+                  - text: guide. You can also
+                  - link "request a file" [ref=f6e248] [cursor=pointer]:
+                    - /url: /wiki/Commons:File_requests
+                  - text: or
+                  - link "request permission for a file already on the internet" [ref=f6e249] [cursor=pointer]:
+                    - /url: /wiki/Commons:Permission_requests
+                  - text: .
+                - term [ref=f6e250]: Identifying?
+                - definition [ref=f6e251]:
+                  - text: Have a browse through
+                  - link "Category:Unidentified subjects" [ref=f6e252] [cursor=pointer]:
+                    - /url: /wiki/Category:Unidentified_subjects
+                  - text: . If you find something you can identify, adjust the
+                  - link "file's categories" [ref=f6e253] [cursor=pointer]:
+                    - /url: /wiki/Commons:Categories
+                  - text: and
+                  - link "depicts" [ref=f6e254] [cursor=pointer]:
+                    - /url: https://www.wikidata.org/wiki/Property:P180
+                  - text: statements in
+                  - link "structured data" [ref=f6e255] [cursor=pointer]:
+                    - /url: /wiki/Commons:Structured_data
+                  - text: .
+                - term [ref=f6e256]: Creating?
+                - definition [ref=f6e257]:
+                  - text: Check out all you need to know at our
+                  - link "Contributing your own work" [ref=f6e258] [cursor=pointer]:
+                    - /url: /wiki/Commons:Contributing_your_own_work
+                  - text: guide.
+              - generic [ref=f6e259]:
+                - term [ref=f6e260]: Seeking help?
+                - definition [ref=f6e261]:
+                  - text: "For Commons help see:"
+                  - link "Help:Contents" [ref=f6e262] [cursor=pointer]:
+                    - /url: /wiki/Help:Contents
+                  - text: and
+                  - link "Category:Commons help" [ref=f6e263] [cursor=pointer]:
+                    - /url: /wiki/Category:Commons_help
+                  - text: .
+              - generic [ref=f6e264]:
+                - term [ref=f6e265]: Discussion?
+                - definition [ref=f6e266]:
+                  - text: See the
+                  - link "list of discussion pages" [ref=f6e267] [cursor=pointer]:
+                    - /url: /wiki/Commons:Discussion_pages
+                  - text: .
+                - term [ref=f6e268]: and more!
+                - definition [ref=f6e269]:
+                  - text: To explore more ways you can contribute to this project, check out the
+                  - link "Community Portal" [ref=f6e270] [cursor=pointer]:
+                    - /url: /wiki/Commons:Community_portal
+                  - text: .
+          - generic "Monthly photo challenge" [ref=f6e271]:
+            - generic [ref=f6e273]:
+              - figure [ref=f6e274]:
+                - link "Commons:Photo challenge" [ref=f6e275] [cursor=pointer]:
+                  - /url: /wiki/Commons:Photo_challenge
+              - generic [ref=f6e277]:
+                - text: Take some photos and upload them to meet our monthly thematic challenge, get inspiration and try new subjects!
+                - link "Learn more about the challenges!" [ref=f6e278] [cursor=pointer]:
+                  - /url: /wiki/Commons:Photo_challenge
+              - link [ref=f6e281] [cursor=pointer]:
+                - /url: /wiki/Commons:Photo_challenge#Challenges_open_for_submission
+                - button "Check out this month's challenges" [ref=f6e282]
+          - generic "Highlights" [ref=f6e283]:
+            - paragraph [ref=f6e286]:
+              - text: If you are browsing Commons for the first time, you may want to start with
+              - link "Featured pictures" [ref=f6e288] [cursor=pointer]:
+                - /url: /wiki/Commons:Featured_pictures
+              - text: ","
+              - link "Quality images" [ref=f6e290] [cursor=pointer]:
+                - /url: /wiki/Commons:Quality_images
+              - text: ","
+              - link "Valued images" [ref=f6e292] [cursor=pointer]:
+                - /url: /wiki/Commons:Valued_images
+              - text: or
+              - link "Featured media" [ref=f6e294] [cursor=pointer]:
+                - /url: /wiki/Commons:Featured_media
+              - text: .You can also see some work created by our highly skilled contributors in
+              - link "Meet our photographers" [ref=f6e296] [cursor=pointer]:
+                - /url: /wiki/Commons:Meet_our_photographers
+              - text: and
+              - link "Meet our illustrators" [ref=f6e298] [cursor=pointer]:
+                - /url: /wiki/Commons:Meet_our_illustrators
+              - text: . You may also be interested in
+              - link "Picture of the Year" [ref=f6e300] [cursor=pointer]:
+                - /url: /wiki/Commons:Picture_of_the_Year
+              - text: .
+          - generic "Content" [ref=f6e301]:
+            - generic [ref=f6e304]:
+              - generic [ref=f6e305]:
+                - term [ref=f6e307]: By topic
+                - paragraph [ref=f6e308]:
+                  - link "Nature" [ref=f6e310] [cursor=pointer]:
+                    - /url: /wiki/Category:Nature
+                - list [ref=f6e311]:
+                  - listitem [ref=f6e312]:
+                    - link "Animals" [ref=f6e313] [cursor=pointer]:
+                      - /url: /wiki/Category:Animals
+                    - text: ·
+                  - listitem [ref=f6e314]:
+                    - link "Fossils" [ref=f6e315] [cursor=pointer]:
+                      - /url: /wiki/Category:Fossils
+                    - text: ·
+                  - listitem [ref=f6e316]:
+                    - link "Landscapes" [ref=f6e317] [cursor=pointer]:
+                      - /url: /wiki/Category:Landscapes
+                    - text: ·
+                  - listitem [ref=f6e318]:
+                    - link "Marine organisms" [ref=f6e320] [cursor=pointer]:
+                      - /url: /wiki/Category:Marine_organisms
+                    - text: ·
+                  - listitem [ref=f6e321]:
+                    - link "Plants" [ref=f6e322] [cursor=pointer]:
+                      - /url: /wiki/Category:Plants
+                    - text: ·
+                  - listitem [ref=f6e323]:
+                    - link "Weather" [ref=f6e324] [cursor=pointer]:
+                      - /url: /wiki/Category:Weather
+                - paragraph [ref=f6e325]:
+                  - link "Society" [ref=f6e327] [cursor=pointer]:
+                    - /url: /wiki/Category:Society
+                  - link "Culture" [ref=f6e329] [cursor=pointer]:
+                    - /url: /wiki/Category:Culture
+                - list [ref=f6e330]:
+                  - listitem [ref=f6e331]:
+                    - link "Art" [ref=f6e332] [cursor=pointer]:
+                      - /url: /wiki/Category:Art
+                    - text: ·
+                  - listitem [ref=f6e333]:
+                    - link "Belief" [ref=f6e334] [cursor=pointer]:
+                      - /url: /wiki/Category:Belief
+                    - text: ·
+                  - listitem [ref=f6e335]:
+                    - link "Entertainment" [ref=f6e336] [cursor=pointer]:
+                      - /url: /wiki/Category:Entertainment
+                    - text: ·
+                  - listitem [ref=f6e337]:
+                    - link "Events" [ref=f6e338] [cursor=pointer]:
+                      - /url: /wiki/Category:Events
+                    - text: ·
+                  - listitem [ref=f6e339]:
+                    - link "Flags" [ref=f6e340] [cursor=pointer]:
+                      - /url: /wiki/Category:Flags
+                    - text: ·
+                  - listitem [ref=f6e341]:
+                    - link "Food" [ref=f6e342] [cursor=pointer]:
+                      - /url: /wiki/Category:Food
+                    - text: ·
+                  - listitem [ref=f6e343]:
+                    - link "History" [ref=f6e344] [cursor=pointer]:
+                      - /url: /wiki/Category:History
+                    - text: ·
+                  - listitem [ref=f6e345]:
+                    - link "Language" [ref=f6e346] [cursor=pointer]:
+                      - /url: /wiki/Category:Language
+                    - text: ·
+                  - listitem [ref=f6e347]:
+                    - link "Literature" [ref=f6e348] [cursor=pointer]:
+                      - /url: /wiki/Category:Literature
+                    - text: ·
+                  - listitem [ref=f6e349]:
+                    - link "Music" [ref=f6e350] [cursor=pointer]:
+                      - /url: /wiki/Category:Music
+                    - text: ·
+                  - listitem [ref=f6e351]:
+                    - link "Objects" [ref=f6e352] [cursor=pointer]:
+                      - /url: /wiki/Category:Objects
+                    - text: ·
+                  - listitem [ref=f6e353]:
+                    - link "People" [ref=f6e354] [cursor=pointer]:
+                      - /url: /wiki/Category:People
+                    - text: ·
+                  - listitem [ref=f6e355]:
+                    - link "Places" [ref=f6e356] [cursor=pointer]:
+                      - /url: /wiki/Category:Places
+                    - text: ·
+                  - listitem [ref=f6e357]:
+                    - link "Politics" [ref=f6e358] [cursor=pointer]:
+                      - /url: /wiki/Category:Politics
+                    - text: ·
+                  - listitem [ref=f6e359]:
+                    - link "Sports" [ref=f6e360] [cursor=pointer]:
+                      - /url: /wiki/Category:Sports
+                - paragraph [ref=f6e361]:
+                  - link "Science" [ref=f6e363] [cursor=pointer]:
+                    - /url: /wiki/Category:Science
+                - list [ref=f6e364]:
+                  - listitem [ref=f6e365]:
+                    - link "Astronomy" [ref=f6e366] [cursor=pointer]:
+                      - /url: /wiki/Category:Astronomy
+                    - text: ·
+                  - listitem [ref=f6e367]:
+                    - link "Biology" [ref=f6e368] [cursor=pointer]:
+                      - /url: /wiki/Category:Biology
+                    - text: ·
+                  - listitem [ref=f6e369]:
+                    - link "Chemistry" [ref=f6e370] [cursor=pointer]:
+                      - /url: /wiki/Category:Chemistry
+                    - text: ·
+                  - listitem [ref=f6e371]:
+                    - link "Earth sciences" [ref=f6e372] [cursor=pointer]:
+                      - /url: /wiki/Category:Earth_sciences
+                    - text: ·
+                  - listitem [ref=f6e373]:
+                    - link "Mathematics" [ref=f6e374] [cursor=pointer]:
+                      - /url: /wiki/Category:Mathematics
+                    - text: ·
+                  - listitem [ref=f6e375]:
+                    - link "Medicine" [ref=f6e376] [cursor=pointer]:
+                      - /url: /wiki/Category:Medicine
+                    - text: ·
+                  - listitem [ref=f6e377]:
+                    - link "Physics" [ref=f6e378] [cursor=pointer]:
+                      - /url: /wiki/Category:Physics
+                    - text: ·
+                  - listitem [ref=f6e379]:
+                    - link "Technology" [ref=f6e380] [cursor=pointer]:
+                      - /url: /wiki/Category:Technology
+                - paragraph [ref=f6e381]:
+                  - link "Engineering" [ref=f6e383] [cursor=pointer]:
+                    - /url: /wiki/Category:Engineering
+                - list [ref=f6e384]:
+                  - listitem [ref=f6e385]:
+                    - link "Architecture" [ref=f6e386] [cursor=pointer]:
+                      - /url: /wiki/Category:Architecture
+                    - text: ·
+                  - listitem [ref=f6e387]:
+                    - link "Chemical" [ref=f6e388] [cursor=pointer]:
+                      - /url: /wiki/Category:Chemical_engineering
+                    - text: ·
+                  - listitem [ref=f6e389]:
+                    - link "Civil" [ref=f6e390] [cursor=pointer]:
+                      - /url: /wiki/Category:Civil_engineering
+                    - text: ·
+                  - listitem [ref=f6e391]:
+                    - link "Electrical" [ref=f6e392] [cursor=pointer]:
+                      - /url: /wiki/Category:Electrical_engineering
+                    - text: ·
+                  - listitem [ref=f6e393]:
+                    - link "Environmental" [ref=f6e394] [cursor=pointer]:
+                      - /url: /wiki/Category:Environmental_engineering
+                    - text: ·
+                  - listitem [ref=f6e395]:
+                    - link "Geophysical" [ref=f6e396] [cursor=pointer]:
+                      - /url: /wiki/Category:Geophysical_engineering
+                    - text: ·
+                  - listitem [ref=f6e397]:
+                    - link "Mechanical" [ref=f6e398] [cursor=pointer]:
+                      - /url: /wiki/Category:Mechanical_engineering
+                    - text: ·
+                  - listitem [ref=f6e399]:
+                    - link "Process" [ref=f6e400] [cursor=pointer]:
+                      - /url: /wiki/Category:Process_engineering
+              - generic [ref=f6e401]:
+                - generic [ref=f6e402] [cursor=pointer]: By location
+                - generic: · · · · · · · · · ·
+              - generic [ref=f6e404]:
+                - generic [ref=f6e405] [cursor=pointer]: By type
+                - generic: · · · · · · · · ·
+              - generic [ref=f6e407]:
+                - generic [ref=f6e408] [cursor=pointer]: By author
+                - generic: · · · ·
+              - generic [ref=f6e410]:
+                - generic [ref=f6e411] [cursor=pointer]: By license
+                - generic: · ·
+              - generic [ref=f6e413]:
+                - generic [ref=f6e414] [cursor=pointer]: By source
+                - generic: · ·
+              - term [ref=f6e417]:
+                - link "Images from December 8" [ref=f6e418] [cursor=pointer]:
+                  - /url: /wiki/December_8
+          - paragraph [ref=f6e419]
+          - generic [ref=f6e420]:
+            - figure [ref=f6e422]
+            - generic [ref=f6e424]:
+              - text: Wikimedia Commons is part of the
+              - link "non-profit" [ref=f6e425] [cursor=pointer]:
+                - /url: https://en.wikipedia.org/wiki/Non-profit_organization
+              - text: ","
+              - link "multilingual" [ref=f6e426] [cursor=pointer]:
+                - /url: https://en.wikipedia.org/wiki/Multilingualism
+              - text: ","
+              - link "free-content" [ref=f6e427] [cursor=pointer]:
+                - /url: /wiki/Commons:Licensing
+              - link "Wikimedia" [ref=f6e429] [cursor=pointer]:
+                - /url: https://meta.wikimedia.org/wiki/Wikimedia_movement
+              - text: family.
+            - list [ref=f6e431]:
+              - listitem [ref=f6e432]:
+                - link "Wikipedia" [ref=f6e435] [cursor=pointer]:
+                  - /url: "https://en.wikipedia.org/wiki/en:"
+                - generic [ref=f6e436]:
+                  - link "Wikipedia" [ref=f6e437] [cursor=pointer]:
+                    - /url: "https://en.wikipedia.org/wiki/en:"
+                  - text: Encyclopedia
+              - listitem [ref=f6e438]:
+                - link "Wiktionary" [ref=f6e441] [cursor=pointer]:
+                  - /url: "https://en.wiktionary.org/wiki/en:"
+                - generic [ref=f6e442]:
+                  - link "Wiktionary" [ref=f6e443] [cursor=pointer]:
+                    - /url: "https://en.wiktionary.org/wiki/en:"
+                  - text: Dictionary & thesaurus
+              - listitem [ref=f6e444]:
+                - link "Wikibooks" [ref=f6e447] [cursor=pointer]:
+                  - /url: "https://en.wikibooks.org/wiki/en:"
+                - generic [ref=f6e448]:
+                  - link "Wikibooks" [ref=f6e449] [cursor=pointer]:
+                    - /url: "https://en.wikibooks.org/wiki/en:"
+                  - text: Textbooks & manuals
+              - listitem [ref=f6e450]:
+                - link "Wikiquote" [ref=f6e453] [cursor=pointer]:
+                  - /url: "https://en.wikiquote.org/wiki/en:"
+                - generic [ref=f6e454]:
+                  - link "Wikiquote" [ref=f6e455] [cursor=pointer]:
+                    - /url: "https://en.wikiquote.org/wiki/en:"
+                  - text: Quotations
+              - listitem [ref=f6e456]:
+                - link "Wikispecies" [ref=f6e459] [cursor=pointer]:
+                  - /url: https://species.wikimedia.org/wiki/Main_Page
+                - generic [ref=f6e460]:
+                  - link "Wikispecies" [ref=f6e461] [cursor=pointer]:
+                    - /url: https://species.wikimedia.org/wiki/Main_Page
+                  - text: Species directory
+              - listitem [ref=f6e462]:
+                - link "Wikiversity" [ref=f6e465] [cursor=pointer]:
+                  - /url: "https://en.wikiversity.org/wiki/en:"
+                - generic [ref=f6e466]:
+                  - link "Wikiversity" [ref=f6e467] [cursor=pointer]:
+                    - /url: "https://en.wikiversity.org/wiki/en:"
+                  - text: Learning resources
+              - listitem [ref=f6e468]:
+                - link "Wikivoyage" [ref=f6e471] [cursor=pointer]:
+                  - /url: "https://en.wikivoyage.org/wiki/en:"
+                - generic [ref=f6e472]:
+                  - link "Wikivoyage" [ref=f6e473] [cursor=pointer]:
+                    - /url: "https://en.wikivoyage.org/wiki/en:"
+                  - text: Travel guide
+              - listitem [ref=f6e474]:
+                - link "Wikisource" [ref=f6e477] [cursor=pointer]:
+                  - /url: "https://en.wikisource.org/wiki/en:"
+                - generic [ref=f6e478]:
+                  - link "Wikisource" [ref=f6e479] [cursor=pointer]:
+                    - /url: "https://en.wikisource.org/wiki/en:"
+                  - text: Source texts
+              - listitem [ref=f6e480]:
+                - link "Wikidata" [ref=f6e483] [cursor=pointer]:
+                  - /url: https://www.wikidata.org/wiki/
+                - generic [ref=f6e484]:
+                  - link "Wikidata" [ref=f6e485] [cursor=pointer]:
+                    - /url: https://www.wikidata.org/wiki/Wikidata:Main_Page/Content/en
+                  - text: Knowledge base
+              - listitem [ref=f6e486]:
+                - link "MediaWiki" [ref=f6e489] [cursor=pointer]:
+                  - /url: https://www.mediawiki.org/wiki/Template:Main_page/en
+                - generic [ref=f6e490]:
+                  - link "MediaWiki" [ref=f6e491] [cursor=pointer]:
+                    - /url: https://www.mediawiki.org/wiki/Template:Main_page/en
+                  - text: Wiki software development
+              - listitem [ref=f6e492]:
+                - link "Wikifunctions" [ref=f6e495] [cursor=pointer]:
+                  - /url: https://www.wikifunctions.org/wiki/Wikifunctions:Main_Page/en
+                - generic [ref=f6e496]:
+                  - link "Wikifunctions" [ref=f6e497] [cursor=pointer]:
+                    - /url: https://www.wikifunctions.org/wiki/Template:Main_page/en
+                  - text: Library of functions
+              - listitem [ref=f6e498]:
+                - link "Meta-Wiki" [ref=f6e501] [cursor=pointer]:
+                  - /url: https://meta.wikimedia.org/wiki/Main_Page/en
+                - generic [ref=f6e502]:
+                  - link "Meta-Wiki" [ref=f6e503] [cursor=pointer]:
+                    - /url: https://meta.wikimedia.org/wiki/Main_Page/en
+                  - text: Coordination
+          - list [ref=f6e506]:
+            - listitem [ref=f6e507]:
+              - link "Afrikaans" [ref=f6e510] [cursor=pointer]:
+                - /url: /wiki/Tuisblad
+              - text: ·
+            - listitem [ref=f6e511]:
+              - link "Alemannisch" [ref=f6e514] [cursor=pointer]:
+                - /url: /wiki/Houptsyte
+              - text: ·
+            - listitem [ref=f6e515]:
+              - link "aragonés" [ref=f6e518] [cursor=pointer]:
+                - /url: /wiki/Portalada
+              - text: ·
+            - listitem [ref=f6e519]:
+              - link "Ænglisc" [ref=f6e522] [cursor=pointer]:
+                - /url: /wiki/H%C4%93afodtramet
+              - text: ·
+            - listitem [ref=f6e523]:
+              - link "अंगिका" [ref=f6e526] [cursor=pointer]:
+                - /url: /wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0_(anp)
+              - text: ·
+            - listitem [ref=f6e527]:
+              - link "العربية" [ref=f6e530] [cursor=pointer]:
+                - /url: /wiki/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9
+              - text: ·
+            - listitem [ref=f6e531]:
+              - link "asturianu" [ref=f6e534] [cursor=pointer]:
+                - /url: /wiki/Entamu
+              - text: ·
+            - listitem [ref=f6e535]:
+              - link "авар" [ref=f6e538] [cursor=pointer]:
+                - /url: /wiki/%D0%91%D0%B5%D1%82%D3%80%D0%B5%D1%80%D0%B0%D0%B1_%D0%B3%D1%8C%D1%83%D0%BC%D0%B5%D1%80
+              - text: ·
+            - listitem [ref=f6e539]:
+              - link "Basa Bali" [ref=f6e542] [cursor=pointer]:
+                - /url: /wiki/Kaca_Utama
+              - text: ·
+            - listitem [ref=f6e543]:
+              - link "Boarisch" [ref=f6e546] [cursor=pointer]:
+                - /url: /wiki/Hauptseiten
+              - text: ·
+            - listitem [ref=f6e547]:
+              - link "беларуская" [ref=f6e550] [cursor=pointer]:
+                - /url: /wiki/%D0%9F%D0%B5%D1%80%D1%88%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%BD%D0%BA%D0%B0
+              - text: ·
+            - listitem [ref=f6e551]:
+              - link "беларуская (тарашкевіца)" [ref=f6e554] [cursor=pointer]:
+                - /url: /wiki/%D0%93%D0%B0%D0%BB%D0%BE%D1%9E%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%BD%D0%BA%D0%B0
+              - text: ·
+            - listitem [ref=f6e555]:
+              - link "български" [ref=f6e558] [cursor=pointer]:
+                - /url: /wiki/%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BD%D0%B0_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0
+              - text: ·
+            - listitem [ref=f6e559]:
+              - link "भोजपुरी" [ref=f6e562] [cursor=pointer]:
+                - /url: /wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%BE
+              - text: ·
+            - listitem [ref=f6e563]:
+              - link "Banjar" [ref=f6e566] [cursor=pointer]:
+                - /url: /wiki/Tungkaran_Tatambaian
+              - text: ·
+            - listitem [ref=f6e567]:
+              - link "বাংলা" [ref=f6e570] [cursor=pointer]:
+                - /url: /wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8_%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE
+              - text: ·
+            - listitem [ref=f6e571]:
+              - link "brezhoneg" [ref=f6e574] [cursor=pointer]:
+                - /url: /wiki/Degemer
+              - text: ·
+            - listitem [ref=f6e575]:
+              - link "bosanski" [ref=f6e578] [cursor=pointer]:
+                - /url: /wiki/Po%C4%8Detna_strana
+              - text: ·
+            - listitem [ref=f6e579]:
+              - link "català" [ref=f6e582] [cursor=pointer]:
+                - /url: /wiki/Commons:P%C3%A0gina_principal
+              - text: ·
+            - listitem [ref=f6e583]:
+              - link "閩東語 / Mìng-dĕ̤ng-ngṳ̄" [ref=f6e586] [cursor=pointer]:
+                - /url: /wiki/T%C3%A0u-hi%C4%95k
+              - text: ·
+            - listitem [ref=f6e587]:
+              - link "کوردی" [ref=f6e590] [cursor=pointer]:
+                - /url: /wiki/%D8%AF%DB%95%D8%B3%D8%AA%D9%BE%DB%8E%DA%A9
+              - text: ·
+            - listitem [ref=f6e591]:
+              - link "čeština" [ref=f6e594] [cursor=pointer]:
+                - /url: /wiki/Hlavn%C3%AD_strana
+              - text: ·
+            - listitem [ref=f6e595]:
+              - link "Cymraeg" [ref=f6e598] [cursor=pointer]:
+                - /url: /wiki/Hafan
+              - text: ·
+            - listitem [ref=f6e599]:
+              - link "dansk" [ref=f6e602] [cursor=pointer]:
+                - /url: /wiki/Forside
+              - text: ·
+            - listitem [ref=f6e603]:
+              - link "Deutsch" [ref=f6e606] [cursor=pointer]:
+                - /url: /wiki/Hauptseite
+              - text: ·
+            - listitem [ref=f6e607]:
+              - link "Zazaki" [ref=f6e610] [cursor=pointer]:
+                - /url: /wiki/Pela_Seri
+              - text: ·
+            - listitem [ref=f6e611]:
+              - link "Ελληνικά" [ref=f6e614] [cursor=pointer]:
+                - /url: /wiki/%CE%91%CF%81%CF%87%CE%B9%CE%BA%CE%AE_%CF%83%CE%B5%CE%BB%CE%AF%CE%B4%CE%B1
+              - text: ·
+            - listitem [ref=f6e615]:
+              - generic [ref=f6e616]: English
+              - text: ·
+            - listitem [ref=f6e618]:
+              - link "Esperanto" [ref=f6e621] [cursor=pointer]:
+                - /url: /wiki/%C4%88efpa%C4%9Do
+              - text: ·
+            - listitem [ref=f6e622]:
+              - link "español" [ref=f6e625] [cursor=pointer]:
+                - /url: /wiki/Portada
+              - text: ·
+            - listitem [ref=f6e626]:
+              - link "eesti" [ref=f6e629] [cursor=pointer]:
+                - /url: /wiki/Esileht
+              - text: ·
+            - listitem [ref=f6e630]:
+              - link "euskara" [ref=f6e633] [cursor=pointer]:
+                - /url: /wiki/Azala
+              - text: ·
+            - listitem [ref=f6e634]:
+              - link "estremeñu" [ref=f6e637] [cursor=pointer]:
+                - /url: /wiki/P%C3%A1hina_prencipal
+              - text: ·
+            - listitem [ref=f6e638]:
+              - link "فارسی" [ref=f6e641] [cursor=pointer]:
+                - /url: /wiki/%D8%B5%D9%81%D8%AD%D9%87%D9%94_%D8%A7%D8%B5%D9%84%DB%8C
+              - text: ·
+            - listitem [ref=f6e642]:
+              - link "suomi" [ref=f6e645] [cursor=pointer]:
+                - /url: /wiki/Etusivu
+              - text: ·
+            - listitem [ref=f6e646]:
+              - link "føroyskt" [ref=f6e649] [cursor=pointer]:
+                - /url: /wiki/Fors%C3%AD%C3%B0a/fo
+              - text: ·
+            - listitem [ref=f6e650]:
+              - link "français" [ref=f6e653] [cursor=pointer]:
+                - /url: /wiki/Accueil
+              - text: ·
+            - listitem [ref=f6e654]:
+              - link "Frysk" [ref=f6e657] [cursor=pointer]:
+                - /url: /wiki/Haadside
+              - text: ·
+            - listitem [ref=f6e658]:
+              - link "Gaeilge" [ref=f6e661] [cursor=pointer]:
+                - /url: /wiki/Pr%C3%ADomhleathanach
+              - text: ·
+            - listitem [ref=f6e662]:
+              - link "galego" [ref=f6e665] [cursor=pointer]:
+                - /url: /wiki/Portada_galega
+              - text: ·
+            - listitem [ref=f6e666]:
+              - link "Ἀρχαία ἑλληνικὴ" [ref=f6e669] [cursor=pointer]:
+                - /url: /wiki/%CE%9A%CF%85%CF%81%CE%AF%CE%B1_%CE%94%CE%AD%CE%BB%CF%84%CE%BF%CF%82
+              - text: ·
+            - listitem [ref=f6e670]:
+              - link "ગુજરાતી" [ref=f6e673] [cursor=pointer]:
+                - /url: /wiki/%E0%AA%AE%E0%AB%81%E0%AA%96%E0%AA%AA%E0%AB%83%E0%AA%B7%E0%AB%8D%E0%AA%A0
+              - text: ·
+            - listitem [ref=f6e674]:
+              - link "客家語 / Hak-kâ-ngî" [ref=f6e677] [cursor=pointer]:
+                - /url: /wiki/Th%C3%A8u-ya%CC%8Dp
+              - text: ·
+            - listitem [ref=f6e678]:
+              - link "עברית" [ref=f6e681] [cursor=pointer]:
+                - /url: /wiki/%D7%A2%D7%9E%D7%95%D7%93_%D7%A8%D7%90%D7%A9%D7%99
+              - text: ·
+            - listitem [ref=f6e682]:
+              - link "हिन्दी" [ref=f6e685] [cursor=pointer]:
+                - /url: /wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0_(hi)
+              - text: ·
+            - listitem [ref=f6e686]:
+              - link "hrvatski" [ref=f6e689] [cursor=pointer]:
+                - /url: /wiki/Glavna_stranica
+              - text: ·
+            - listitem [ref=f6e690]:
+              - link "hornjoserbsce" [ref=f6e693] [cursor=pointer]:
+                - /url: /wiki/H%C5%82owna_strona
+              - text: ·
+            - listitem [ref=f6e694]:
+              - link "magyar" [ref=f6e697] [cursor=pointer]:
+                - /url: /wiki/Kezd%C5%91lap
+              - text: ·
+            - listitem [ref=f6e698]:
+              - link "հայերեն" [ref=f6e701] [cursor=pointer]:
+                - /url: /wiki/%D4%B3%D5%AC%D5%AD%D5%A1%D5%BE%D5%B8%D6%80_%D4%B7%D5%BB
+              - text: ·
+            - listitem [ref=f6e702]:
+              - link "interlingua" [ref=f6e705] [cursor=pointer]:
+                - /url: /wiki/Pagina_principal
+              - text: ·
+            - listitem [ref=f6e706]:
+              - link "Bahasa Indonesia" [ref=f6e709] [cursor=pointer]:
+                - /url: /wiki/Halaman_Utama
+              - text: ·
+            - listitem [ref=f6e710]:
+              - link "Igbo" [ref=f6e713] [cursor=pointer]:
+                - /url: /wiki/Ih%E1%BB%A5_Mbus%E1%BB%A5
+              - text: ·
+            - listitem [ref=f6e714]:
+              - link "íslenska" [ref=f6e717] [cursor=pointer]:
+                - /url: /wiki/Fors%C3%AD%C3%B0a/is
+              - text: ·
+            - listitem [ref=f6e718]:
+              - link "italiano" [ref=f6e721] [cursor=pointer]:
+                - /url: /wiki/Pagina_principale
+              - text: ·
+            - listitem [ref=f6e722]:
+              - link "日本語" [ref=f6e725] [cursor=pointer]:
+                - /url: /wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8
+              - text: ·
+            - listitem [ref=f6e726]:
+              - link "Jawa" [ref=f6e729] [cursor=pointer]:
+                - /url: /wiki/Pendhapa
+              - text: ·
+            - listitem [ref=f6e730]:
+              - link "ქართული" [ref=f6e733] [cursor=pointer]:
+                - /url: /wiki/%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%90%E1%83%A0%E1%83%98_%E1%83%92%E1%83%95%E1%83%94%E1%83%A0%E1%83%93%E1%83%98
+              - text: ·
+            - listitem [ref=f6e734]:
+              - link "қазақша" [ref=f6e737] [cursor=pointer]:
+                - /url: /wiki/%D0%91%D0%B0%D1%81%D1%82%D1%8B_%D0%B1%D0%B5%D1%82
+              - text: ·
+            - listitem [ref=f6e738]:
+              - link "ភាសាខ្មែរ" [ref=f6e741] [cursor=pointer]:
+                - /url: /wiki/%E1%9E%91%E1%9F%86%E1%9E%96%E1%9F%90%E1%9E%9A%E1%9E%8A%E1%9E%BE%E1%9E%98
+              - text: ·
+            - listitem [ref=f6e742]:
+              - link "ಕನ್ನಡ" [ref=f6e745] [cursor=pointer]:
+                - /url: /wiki/%E0%B2%AE%E0%B3%81%E0%B2%96%E0%B3%8D%E0%B2%AF_%E0%B2%AA%E0%B3%81%E0%B2%9F
+              - text: ·
+            - listitem [ref=f6e746]:
+              - link "한국어" [ref=f6e749] [cursor=pointer]:
+                - /url: /wiki/%EB%8C%80%EB%AC%B8
+              - text: ·
+            - listitem [ref=f6e750]:
+              - link "조선말" [ref=f6e753] [cursor=pointer]:
+                - /url: /wiki/%EC%B2%AB%ED%8E%98%EC%A7%80
+              - text: ·
+            - listitem [ref=f6e754]:
+              - link "kurdî" [ref=f6e757] [cursor=pointer]:
+                - /url: /wiki/Destp%C3%AAk
+              - text: ·
+            - listitem [ref=f6e758]:
+              - link "Latina" [ref=f6e761] [cursor=pointer]:
+                - /url: /wiki/Pagina_prima
+              - text: ·
+            - listitem [ref=f6e762]:
+              - link "Lëtzebuergesch" [ref=f6e765] [cursor=pointer]:
+                - /url: /wiki/Haapts%C3%A4it
+              - text: ·
+            - listitem [ref=f6e766]:
+              - link "lietuvių" [ref=f6e769] [cursor=pointer]:
+                - /url: /wiki/Pagrindinis_puslapis
+              - text: ·
+            - listitem [ref=f6e770]:
+              - link "latviešu" [ref=f6e773] [cursor=pointer]:
+                - /url: /wiki/S%C4%81kumlapa
+              - text: ·
+            - listitem [ref=f6e774]:
+              - link "मैथिली" [ref=f6e777] [cursor=pointer]:
+                - /url: /wiki/%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%81%E0%A4%96_%E0%A4%AA%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%BE
+              - text: ·
+            - listitem [ref=f6e778]:
+              - link "Malagasy" [ref=f6e781] [cursor=pointer]:
+                - /url: /wiki/Fandraisana
+              - text: ·
+            - listitem [ref=f6e782]:
+              - link "македонски" [ref=f6e785] [cursor=pointer]:
+                - /url: /wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0
+              - text: ·
+            - listitem [ref=f6e786]:
+              - link "മലയാളം" [ref=f6e789] [cursor=pointer]:
+                - /url: /wiki/%E0%B4%AA%E0%B5%8D%E0%B4%B0%E0%B4%A7%E0%B4%BE%E0%B4%A8_%E0%B4%A4%E0%B4%BE%E0%B5%BE
+              - text: ·
+            - listitem [ref=f6e790]:
+              - link "ꯃꯤꯇꯩ ꯂꯣꯟ" [ref=f6e793] [cursor=pointer]:
+                - /url: /wiki/%EA%AF%83%EA%AF%94%EA%AF%A8%EA%AF%91%EA%AF%A3%EA%AF%8F%EA%AF%95_%EA%AF%82%EA%AF%83%EA%AF%A5%EA%AF%8F
+              - text: ·
+            - listitem [ref=f6e794]:
+              - link "मराठी" [ref=f6e797] [cursor=pointer]:
+                - /url: /wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0_(mr)
+              - text: ·
+            - listitem [ref=f6e798]:
+              - link "Bahasa Melayu" [ref=f6e801] [cursor=pointer]:
+                - /url: /wiki/Laman_Utama
+              - text: ·
+            - listitem [ref=f6e802]:
+              - link "Malti" [ref=f6e805] [cursor=pointer]:
+                - /url: /wiki/Il-Pa%C4%A1na_prin%C4%8Bipali
+              - text: ·
+            - listitem [ref=f6e806]:
+              - link "Mirandés" [ref=f6e809] [cursor=pointer]:
+                - /url: /wiki/P%C3%A1igina_percipal
+              - text: ·
+            - listitem [ref=f6e810]:
+              - link "မြန်မာဘာသာ" [ref=f6e813] [cursor=pointer]:
+                - /url: /wiki/%E1%80%97%E1%80%9F%E1%80%AD%E1%80%AF%E1%80%85%E1%80%AC%E1%80%99%E1%80%BB%E1%80%80%E1%80%BA%E1%80%94%E1%80%BE%E1%80%AC
+              - text: ·
+            - listitem [ref=f6e814]:
+              - link "مازِرونی" [ref=f6e817] [cursor=pointer]:
+                - /url: /wiki/%DA%AF%D8%AA_%D9%88%D9%84%DA%AF
+              - text: ·
+            - listitem [ref=f6e818]:
+              - link "Nāhuatl" [ref=f6e821] [cursor=pointer]:
+                - /url: /wiki/Cal%C4%ABxatl
+              - text: ·
+            - listitem [ref=f6e822]:
+              - link "Napulitano" [ref=f6e825] [cursor=pointer]:
+                - /url: /wiki/Paggena_prencepale
+              - text: ·
+            - listitem [ref=f6e826]:
+              - link "Plattdüütsch" [ref=f6e829] [cursor=pointer]:
+                - /url: /wiki/H%C3%B6%C3%B6ftsiet
+              - text: ·
+            - listitem [ref=f6e830]:
+              - link "Nedersaksies" [ref=f6e833] [cursor=pointer]:
+                - /url: /wiki/V%C3%B6%C3%A4rblad
+              - text: ·
+            - listitem [ref=f6e834]:
+              - link "नेपाली" [ref=f6e837] [cursor=pointer]:
+                - /url: /wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0
+              - text: ·
+            - listitem [ref=f6e838]:
+              - link "Nederlands" [ref=f6e841] [cursor=pointer]:
+                - /url: /wiki/Hoofdpagina
+              - text: ·
+            - listitem [ref=f6e842]:
+              - link "norsk nynorsk" [ref=f6e845] [cursor=pointer]:
+                - /url: /wiki/Hovudside
+              - text: ·
+            - listitem [ref=f6e846]:
+              - link "norsk" [ref=f6e849] [cursor=pointer]:
+                - /url: /wiki/Hovedside
+              - text: ·
+            - listitem [ref=f6e850]:
+              - link "occitan" [ref=f6e853] [cursor=pointer]:
+                - /url: /wiki/Acu%C3%A8lh
+              - text: ·
+            - listitem [ref=f6e854]:
+              - link "ଓଡ଼ିଆ" [ref=f6e857] [cursor=pointer]:
+                - /url: /wiki/%E0%AC%AA%E0%AD%8D%E0%AC%B0%E0%AC%A7%E0%AC%BE%E0%AC%A8_%E0%AC%AA%E0%AD%83%E0%AC%B7%E0%AD%8D%E0%AC%A0%E0%AC%BE
+              - text: ·
+            - listitem [ref=f6e858]:
+              - link "ирон" [ref=f6e861] [cursor=pointer]:
+                - /url: /wiki/%D0%A1%C3%A6%D0%B9%D1%80%D0%B0%D0%B3_%D1%84%D0%B0%D1%80%D1%81
+              - text: ·
+            - listitem [ref=f6e862]:
+              - link "ਪੰਜਾਬੀ" [ref=f6e865] [cursor=pointer]:
+                - /url: /wiki/%E0%A8%AE%E0%A9%81%E0%A9%B1%E0%A8%96_%E0%A8%B8%E0%A8%AB%E0%A8%BC%E0%A8%BE
+              - text: ·
+            - listitem [ref=f6e866]:
+              - link "Kapampangan" [ref=f6e869] [cursor=pointer]:
+                - /url: /wiki/Pamuklat
+              - text: ·
+            - listitem [ref=f6e870]:
+              - link "Picard" [ref=f6e873] [cursor=pointer]:
+                - /url: /wiki/Pache_picarte
+              - text: ·
+            - listitem [ref=f6e874]:
+              - link "polski" [ref=f6e877] [cursor=pointer]:
+                - /url: /wiki/Strona_g%C5%82%C3%B3wna
+              - text: ·
+            - listitem [ref=f6e878]:
+              - link "پنجابی" [ref=f6e881] [cursor=pointer]:
+                - /url: /wiki/%D9%85%DA%A9%DA%BE_%D8%B5%D9%81%D8%AD%DB%81
+              - text: ·
+            - listitem [ref=f6e882]:
+              - link "prūsiskan" [ref=f6e885] [cursor=pointer]:
+                - /url: /wiki/Galwas_p%C4%81usan
+              - text: ·
+            - listitem [ref=f6e886]:
+              - link "پښتو" [ref=f6e889] [cursor=pointer]:
+                - /url: /wiki/%D9%84%D9%88%D9%85%DA%93%DB%8C_%D9%85%D8%AE
+              - text: ·
+            - listitem [ref=f6e890]:
+              - link "português" [ref=f6e893] [cursor=pointer]:
+                - /url: /wiki/P%C3%A1gina_principal
+              - text: ·
+            - listitem [ref=f6e894]:
+              - link "Runa Simi" [ref=f6e897] [cursor=pointer]:
+                - /url: /wiki/Qhapaq_p%27anqa
+              - text: ·
+            - listitem [ref=f6e898]:
+              - link "română" [ref=f6e901] [cursor=pointer]:
+                - /url: /wiki/Pagina_principal%C4%83
+              - text: ·
+            - listitem [ref=f6e902]:
+              - link "русский" [ref=f6e905] [cursor=pointer]:
+                - /url: /wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0
+              - text: ·
+            - listitem [ref=f6e906]:
+              - link "संस्कृतम्" [ref=f6e909] [cursor=pointer]:
+                - /url: /wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A4%AA%E0%A5%81%E0%A4%9F%E0%A4%AE%E0%A5%8D
+              - text: ·
+            - listitem [ref=f6e910]:
+              - link "ᱥᱟᱱᱛᱟᱲᱤ" [ref=f6e913] [cursor=pointer]:
+                - /url: /wiki/%E1%B1%A2%E1%B1%A9%E1%B1%AC%E1%B1%A9%E1%B1%9B_%E1%B1%A5%E1%B1%9F%E1%B1%A6%E1%B1%B4%E1%B1%9F
+              - text: ·
+            - listitem [ref=f6e914]:
+              - link "sardu" [ref=f6e917] [cursor=pointer]:
+                - /url: /wiki/P%C3%A0gina_printzipale
+              - text: ·
+            - listitem [ref=f6e918]:
+              - link "sicilianu" [ref=f6e921] [cursor=pointer]:
+                - /url: /wiki/P%C3%A0ggina_principali
+              - text: ·
+            - listitem [ref=f6e922]:
+              - link "Scots" [ref=f6e925] [cursor=pointer]:
+                - /url: /wiki/Scots_Commons
+              - text: ·
+            - listitem [ref=f6e926]:
+              - link "srpskohrvatski / српскохрватски" [ref=f6e929] [cursor=pointer]:
+                - /url: /wiki/Glavna_stranica_(sh)
+              - text: ·
+            - listitem [ref=f6e930]:
+              - link "සිංහල" [ref=f6e933] [cursor=pointer]:
+                - /url: /wiki/%E0%B6%B8%E0%B7%94%E0%B6%BD%E0%B7%8A_%E0%B6%B4%E0%B7%92%E0%B6%A7%E0%B7%94%E0%B7%80
+              - text: ·
+            - listitem [ref=f6e934]:
+              - link "Simple English" [ref=f6e937] [cursor=pointer]:
+                - /url: /wiki/Simple_English
+              - text: ·
+            - listitem [ref=f6e938]:
+              - link "slovenčina" [ref=f6e941] [cursor=pointer]:
+                - /url: /wiki/Hlavn%C3%A1_str%C3%A1nka
+              - text: ·
+            - listitem [ref=f6e942]:
+              - link "slovenščina" [ref=f6e945] [cursor=pointer]:
+                - /url: /wiki/Glavna_stran
+              - text: ·
+            - listitem [ref=f6e946]:
+              - link "Soomaaliga" [ref=f6e949] [cursor=pointer]:
+                - /url: /wiki/Bogga_Hore
+              - text: ·
+            - listitem [ref=f6e950]:
+              - link "shqip" [ref=f6e953] [cursor=pointer]:
+                - /url: /wiki/Faqja_kryesore
+              - text: ·
+            - listitem [ref=f6e954]:
+              - link "српски / srpski" [ref=f6e957] [cursor=pointer]:
+                - /url: /wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B0
+              - text: ·
+            - listitem [ref=f6e958]:
+              - link "Seeltersk" [ref=f6e961] [cursor=pointer]:
+                - /url: /wiki/Haudsiede_Commons
+              - text: ·
+            - listitem [ref=f6e962]:
+              - link "Sunda" [ref=f6e965] [cursor=pointer]:
+                - /url: /wiki/Tepas
+              - text: ·
+            - listitem [ref=f6e966]:
+              - link "svenska" [ref=f6e969] [cursor=pointer]:
+                - /url: /wiki/Huvudsida
+              - text: ·
+            - listitem [ref=f6e970]:
+              - link "ꠍꠤꠟꠐꠤ" [ref=f6e973] [cursor=pointer]:
+                - /url: /wiki/%EA%A0%9D%EA%A0%A5%EA%A0%9F_%EA%A0%99%EA%A0%A3%EA%A0%94%EA%A0%A3
+              - text: ·
+            - listitem [ref=f6e974]:
+              - link "ślůnski" [ref=f6e977] [cursor=pointer]:
+                - /url: /wiki/Przodni%C5%8F_zajta
+              - text: ·
+            - listitem [ref=f6e978]:
+              - link "தமிழ்" [ref=f6e981] [cursor=pointer]:
+                - /url: /wiki/%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B1%E0%AF%8D_%E0%AE%AA%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D
+              - text: ·
+            - listitem [ref=f6e982]:
+              - link "తెలుగు" [ref=f6e985] [cursor=pointer]:
+                - /url: /wiki/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF_%E0%B0%AA%E0%B1%87%E0%B0%9C%E0%B1%80
+              - text: ·
+            - listitem [ref=f6e986]:
+              - link "тоҷикӣ" [ref=f6e989] [cursor=pointer]:
+                - /url: /wiki/%D0%A1%D0%B0%D2%B3%D0%B8%D1%84%D0%B0%D0%B8_%D0%B0%D1%81%D0%BB%D3%A3
+              - text: ·
+            - listitem [ref=f6e990]:
+              - link "ไทย" [ref=f6e993] [cursor=pointer]:
+                - /url: /wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81
+              - text: ·
+            - listitem [ref=f6e994]:
+              - link "Tagalog" [ref=f6e997] [cursor=pointer]:
+                - /url: /wiki/Unang_Pahina
+              - text: ·
+            - listitem [ref=f6e998]:
+              - link "Türkçe" [ref=f6e1001] [cursor=pointer]:
+                - /url: /wiki/Anasayfa
+              - text: ·
+            - listitem [ref=f6e1002]:
+              - link "удмурт" [ref=f6e1005] [cursor=pointer]:
+                - /url: /wiki/%D0%9A%D1%83%D1%82%D1%81%D0%BA%D0%BE%D0%BD_%D0%B1%D0%B0%D0%BC
+              - text: ·
+            - listitem [ref=f6e1006]:
+              - link "українська" [ref=f6e1009] [cursor=pointer]:
+                - /url: /wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0_%D1%81%D1%82%D0%BE%D1%80%D1%96%D0%BD%D0%BA%D0%B0
+              - text: ·
+            - listitem [ref=f6e1010]:
+              - link "اردو" [ref=f6e1013] [cursor=pointer]:
+                - /url: /wiki/%D8%B5%D9%81%D8%AD%DB%82_%D8%A7%D9%88%D9%84
+              - text: ·
+            - listitem [ref=f6e1014]:
+              - link "vèneto" [ref=f6e1017] [cursor=pointer]:
+                - /url: /wiki/Pajina_prinsipa%C5%82e
+              - text: ·
+            - listitem [ref=f6e1018]:
+              - link "Tiếng Việt" [ref=f6e1021] [cursor=pointer]:
+                - /url: /wiki/Trang_Ch%C3%ADnh
+              - text: ·
+            - listitem [ref=f6e1022]:
+              - link "Volapük" [ref=f6e1025] [cursor=pointer]:
+                - /url: /wiki/Cifapad
+              - text: ·
+            - listitem [ref=f6e1026]:
+              - link "Winaray" [ref=f6e1029] [cursor=pointer]:
+                - /url: /wiki/Syahan_nga_Pakli
+              - text: ·
+            - listitem [ref=f6e1030]:
+              - link "ייִדיש" [ref=f6e1033] [cursor=pointer]:
+                - /url: /wiki/%D7%A2%D7%A8%D7%A9%D7%98%D7%A2_%D7%96%D7%B2%D6%B7%D7%98
+              - text: ·
+            - listitem [ref=f6e1034]:
+              - link "Yorùbá" [ref=f6e1037] [cursor=pointer]:
+                - /url: /wiki/Oj%C3%BAew%C3%A9_%C3%80k%E1%BB%8D%CC%81k%E1%BB%8D%CC%81
+              - text: ·
+            - listitem [ref=f6e1038]:
+              - link "粵語" [ref=f6e1041] [cursor=pointer]:
+                - /url: /wiki/%E9%A0%AD%E7%89%88
+              - text: ·
+            - listitem [ref=f6e1042]:
+              - link "文言" [ref=f6e1045] [cursor=pointer]:
+                - /url: /wiki/%E5%8D%B7%E9%A6%96
+              - text: ·
+            - listitem [ref=f6e1046]:
+              - link "中文" [ref=f6e1049] [cursor=pointer]:
+                - /url: /wiki/%E9%A6%96%E9%A1%B5
+              - text: ·
+            - listitem [ref=f6e1050]:
+              - link "閩南語 / Bân-lâm-gí" [ref=f6e1053] [cursor=pointer]:
+                - /url: /wiki/Th%C3%A2u-ia%CC%8Dh
+    - contentinfo [ref=f6e1055]:
+      - list [ref=f6e1056]:
+        - listitem [ref=f6e1057]: This page was last edited on 7 November 2026, at 23:49.
+        - listitem [ref=f6e1058]:
+          - text: Files are available under licenses specified on their description page. All structured data from the file namespace is available under the
+          - link "Creative Commons CC0 License" [ref=f6e1059] [cursor=pointer]:
+            - /url: https://creativecommons.org/publicdomain/zero/1.0/
+          - text: ; all unstructured text is available under the
+          - link "Creative Commons Attribution-ShareAlike License" [ref=f6e1060] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by-sa/4.0/
+          - text: ; additional terms may apply. By using this site, you agree to the
+          - link "Terms of Use" [ref=f6e1061] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use
+          - text: and the
+          - link "Privacy Policy" [ref=f6e1062] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+          - text: .
+      - list:
+        - listitem [ref=f6e1063]:
+          - link "Privacy policy" [ref=f6e1064] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+        - listitem [ref=f6e1065]:
+          - link "About Wikimedia Commons" [ref=f6e1066] [cursor=pointer]:
+            - /url: /wiki/Commons:Welcome
+        - listitem [ref=f6e1067]:
+          - link "Disclaimers" [ref=f6e1068] [cursor=pointer]:
+            - /url: /wiki/Commons:General_disclaimer
+        - listitem [ref=f6e1069]:
+          - link "Legal & safety contacts" [ref=f6e1070] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information
+        - listitem [ref=f6e1071]:
+          - link "Code of Conduct" [ref=f6e1072] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct
+        - listitem [ref=f6e1073]:
+          - link "Developers" [ref=f6e1074] [cursor=pointer]:
+            - /url: https://developer.wikimedia.org
+        - listitem [ref=f6e1075]:
+          - link "Statistics" [ref=f6e1076] [cursor=pointer]:
+            - /url: https://stats.wikimedia.org/#/commons.wikimedia.org
+        - listitem [ref=f6e1077]:
+          - link "Cookie statement" [ref=f6e1078] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement
+        - listitem [ref=f6e1079]:
+          - link "Mobile view" [ref=f6e1080] [cursor=pointer]:
+            - /url: //commons.wikimedia.org/w/index.php?title=Main_Page&mobileaction=toggle_view_mobile
+      - list [ref=f6e1081]:
+        - listitem [ref=f6e1082]:
+          - link [ref=f6e1083] [cursor=pointer]:
+            - /url: https://www.wikimedia.org/
+            - img "Wikimedia Foundation" [ref=f6e1085]
+        - listitem [ref=f6e1086]:
+          - link [ref=f6e1087] [cursor=pointer]:
+            - /url: https://www.mediawiki.org/
+            - img "Powered by MediaWiki" [ref=f6e1089]
+  - generic [ref=f6e1090]:
+    - list

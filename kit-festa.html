@@ -25,7 +25,7 @@
   ul,ol{padding-left:20px;margin:8px 0}
   li{margin:4px 0}
   .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;color:#fff}
-  .r{background:var(--rosso)} .v{background:var(--verde)} .o{background:var(--oro)} .b{background:var(--blu)}
+  .r{background:var(--rosso)} .v{background:var(--verde)} .o{background:var(--oro);color:var(--ink)} .b{background:var(--blu)}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
   .box{border:1px solid var(--line);border-radius:8px;padding:12px 14px}
   .box b{display:block;margin-bottom:2px}
@@ -42,6 +42,26 @@
 </head>
 <body>
 <main>
+<div id="conto" style="background:var(--rosso);color:#fff;border-radius:12px;padding:14px 18px;margin-bottom:24px;font-weight:600;text-align:center">
+  💣 Autodistruzione tra <span id="conto-testo">…</span>
+</div>
+<script>
+  (function () {
+    var fine = new Date(2026, 11, 22, 0, 0, 0); // 22 dicembre 2026, mezzanotte
+    var el = document.getElementById('conto-testo');
+    function aggiorna() {
+      var ms = fine - new Date();
+      if (ms <= 0) { el.textContent = 'zero · questo progetto è stato eliminato'; return; }
+      var g = Math.floor(ms / 86400000);
+      var h = Math.floor(ms % 86400000 / 3600000);
+      var m = Math.floor(ms % 3600000 / 60000);
+      var s = Math.floor(ms % 60000 / 1000);
+      el.textContent = g + 'g ' + h + 'h ' + m + 'm ' + s + 's';
+    }
+    aggiorna();
+    setInterval(aggiorna, 1000);
+  })();
+</script>
 <h1>La Fabbrica di Natale</h1>
 <p class="sub">21 dicembre · circa 100 persone · 4 squadre · 5 ore</p>
 

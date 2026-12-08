@@ -1,0 +1,2 @@
+[     492ms] [WARNING] This page is using the deprecated ResourceLoader module "mediawiki.ui.button".
+[1.41] Please use Codex. See migration guidelines: https://www.mediawiki.org/wiki/Codex/Migrating_from_MediaWiki_UI @ https://commons.wikimedia.org/wiki/Main_Page:1077
