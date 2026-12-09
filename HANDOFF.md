@@ -22,7 +22,8 @@
 - Immagini nel testo (draghi di Aldrovandi, drago finale con motto): ad Alfredo sono sembrate ripetitive e ridicole.
 
 ## Prossimi passi
-- Mappe: una del mondo intero, più carte dettagliate per ogni territorio e reame, punti strategici e collegamenti. Alfredo vuole le mappe vere, per la sua copia personale. Due strade: collega l'estensione Chrome (ha detto «usa chrome liberamente»), oppure scarica lui i link di `fonti/mappe/DA-SCARICARE.txt` in quella cartella. Poi impaginarle nella Parte settima.
+- Mappe e alberi: FATTO. Tavole I-III (draghi, alberi Targaryen) a fine Parte sesta, IV-IX (mappe) a fine Parte settima. SVG in `fonti/mappe/tavole/`, generati da `strumenti/mappe.py` (serve numpy+opencv-contrib in un venv; dati OCR e allineamento in `strumenti/mappe_dati/`) e `strumenti/alberi.py` (python semplice). Marcatore `@@TAVOLA file|singola/doppia|didascalia`. Il mondo su due pagine usa `@page spread` senza margine interno: non far sbordare mai i disegni oltre la colonna, Chrome rimpicciolisce tutto il libro. I trattini nei nomi vanno scritti `&#45;` (build.py avvolge le parole col trattino in <span>).
+- A5 (09/12): pagina 148x210, testo 10pt. Le tavole NON stanno nell'HTML: build.py mette pagine segnaposto (testo QQTAV<nome>QQ), tavole_pdf.py stampa ogni SVG su una pagina A5 sua (fonti/mappe/tavole/pdf/), sovrapponi.swift le incolla sui segnaposto (ultimo passo di make.sh). Motivo: se qualcosa esce dalla colonna Chrome rimpicciolisce TUTTO il libro. Numeri delle tavole assegnati in ordine di pagina (lavoro/didascalie.json). Tabella lunga dei pronomi a 8.3pt per lo stesso motivo.
 - Chiesti anche immagini di draghi, talismani e oggetti dalle stesse wiki, da inserire dove utili (con gusto, vedi sopra).
 - Rilettura di Alfredo (geografia e introduzioni; le curiosità non sono verificate online). Dopo l'ultimo giro non sono state riviste tutte le pagine.
 - Festa: restano le voci «Dubbi» nel documento.
