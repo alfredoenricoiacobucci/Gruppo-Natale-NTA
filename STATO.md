@@ -1,3 +1,4 @@
-2026-12-09 · Manuale in A5, 208 pagine, testo 10 pt, margine inferiore 18 mm. Mondo su due pagine (86-87) quasi a tutta pagina, alberi più grandi, testatine piccole, colophon con Alfredo e Margherita.
-Resta: rilettura di Alfredo, controllo date e nomi nell'albero, dubbi sulla festa. Dettagli in HANDOFF.md.
+2026-12-10 · Stampa 3D sulla Scrivania: pesce, mano, croce INRI, ostia JHS, targhetta (anche a 2 colori). Manuale A5 invariato (dettagli in HANDOFF.md).
+Fatto: «Estrazione squadre» https://claude.ai/artifact/8UWT96HwYVPjj1XUdHvDg7 — colori per squadra, solo Invio: una squadra per volta (membri → fazione → ruolo), poi riepilogo con i 4 nomi da scrivere → giochi → scalpo → rivelazione.
+Resta: provarla con la lista vera; punti per i posti dello scalpo da decidere; rilettura del manuale.
 Cartella cancellata in automatico il 22/12/2026.
