@@ -1,4 +1,3 @@
-2026-12-10 · Stampa 3D sulla Scrivania: pesce, mano, croce INRI, ostia JHS, targhetta (anche a 2 colori). Manuale A5 invariato (dettagli in HANDOFF.md).
-Fatto: «Estrazione squadre» https://claude.ai/artifact/8UWT96HwYVPjj1XUdHvDg7 — colori per squadra, solo Invio: una squadra per volta (membri → fazione → ruolo), poi riepilogo con i 4 nomi da scrivere → giochi → scalpo → rivelazione.
-Resta: provarla con la lista vera; punti per i posti dello scalpo da decidere; rilettura del manuale.
+2026-12-11 · Estrazione squadre: asta con offerte di tutte le squadre (conta solo quella di chi vince il boss); Boss fight vinto/perso + abilità premio (Franz Una mano, Veronica Due passi, Fabrizio Zero passi, Assia Tre mani) mostrate nel Ninja, scambiate se Assia-Veronica o Franz-Fabrizio. https://claude.ai/artifact/8UWT96HwYVPjj1XUdHvDg7 · copia locale estrazione-squadre.html
+Resta: centro scommesse (rimandato); valori di Franz/Fabrizio e vita di Assia; doc ancora con finaliste/Ombre/Scalpo; studenti da escludere.
 Cartella cancellata in automatico il 22/12/2026.

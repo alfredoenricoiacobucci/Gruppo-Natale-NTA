@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "/Users/enricoiacobucci/Downloads/Progetti VibeCode/Gruppo-Natale-NTA/estrazione-squadre.html"
+        ],
+        "createdAt": "2026-12-11T14:20:15.379Z",
+        "reason": "Claude: flagged line 521 is a one-line subtitle inheriting body line-height 1.45; display headings use tight leading on purpose for projection"
+      }
+    ]
+  }
+}
