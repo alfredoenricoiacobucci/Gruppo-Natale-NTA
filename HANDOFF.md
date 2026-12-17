@@ -1,4 +1,41 @@
-# Passaggio di consegne (2026-12-11, sera)
+# Passaggio di consegne (2026-12-17) · modifiche alla pagina festa, una alla volta
+
+## Obiettivo
+`estrazione-squadre.html` (solo locale) con l'elenco di modifiche di Alfredo. **Una alla volta: farla, mostrare l'anteprima, aspettare il suo sì.** Niente schede o pagine in più senza chiederlo, non toccare l'impaginazione del resto.
+
+## Fatto
+1. Nomi uguali nelle 4 squadre (`fitG`). 2. Tolto il campo scritto dell'urlo. 3. «Seguito» più grande, stesso posto.
+4. Immacolata: 4 categorie (`PARAM`, `sc.par`) a tocco in ordine con suoni; complete → spariscono e compaiono i 4 pulsanti già calcolati (`calcolaImm`: somma posizioni, pari = stessa posizione, 1-2-2-3, `sc.p0`); a mano ogni tocco cambia posizione.
+5. Turista: riquadro video dentro il gioco (`turBox`, `posTur`, IndexedDB `turista`); il file arrivato con AirDrop si trascina (va bene così).
+6. Divisione interna: nei riquadri degli scontri «Imita X» + 2 parole sempre visibili (`PAROLE`, `nota`), layout invariato. NIENTE pulsante Regole.
+- Tolta la schermata elenco squadre (`#res`): `mostra()` va sempre a `mostraFaz()`.
+
+## Da confermare
+- Punto 6 (ultimo consegnato): semifinali = parole Fase 1, finali = Fase 2; Gruppo n del documento = Squadra n.
+- Non controllati: totale punti con pareggi, nomi con squadre diseguali, urlo vero da AirDrop. Modifiche di oggi non passate al `revisore`.
+
+## Prossimi passi
+7. Pausa sigaretta: timer 5 min, sigaretta che si consuma, tra Divisione interna e Asta. **Domanda aperta:** scheda nuova o finestra a tutto schermo da un pulsante in Divisione interna?
+8. Gettoni doppi: 1° 2 ostie (8), 2° 2 croci (6), 3° 2 mani (4), 4° 2 pesci (2). Asta invariata (puntate di 1, resto a chi vince, gli altri riprendono tutto): «va bene così».
+9. Boss fight: Joe → John Gaeta; «monete» → «Energia» col fulmine; classifica in ordine di chi batte prima il boss, chi perde 0; a schermo: Assia «Tre mani, zero passi», Fabrizio «Una mano, riposizionamento dopo attacco senza passi», Veronica «Una mano, due passi», Franz «Due mani, un passo» (sono anche le abilità premio).
+10. Scontro finale: via il torneo, tutti contro tutti 7 per squadra, il primo cliccato è 4°, l'ultimo rimasto 1° (8 punti); poi schermata con le abilità vinte.
+11. Urlo: la lista scritta lo vuole per tutti in classifica e nel video finale; in chat aveva detto «quando vincono e il primo in classifica». Chiedere.
+12. Aggiornando la pagina riprendere da dove si era, senza far sparire intro e censimento al primo avvio.
+- Tolti: scommesse, problema audio («vanno bene»). Schermo intero: aveva scelto di togliere solo il campo urlo, non toccarlo senza chiedere.
+
+## Cosa ha funzionato
+- Modifiche con script Python a sostituzioni con `assert count==1` (file 16 MB: mai stampare righe intere); CSS prima dell'ultimo `</style>` che precede `<script>`.
+- Prova: tasto P nella pagina; Chrome headless muto con `NODE_PATH=$HOME/.npm/_npx/9833c18b2d85bc59/node_modules` (i pulsanti si ricreano a ogni clic: rifare il selettore).
+- Anteprima (solo se la chiede): `python3 -m http.server 8765 --bind 127.0.0.1` → http://127.0.0.1:8765/estrazione-squadre.html
+
+## Cosa non ha funzionato
+- Fare tutte le modifiche insieme con schede nuove: impaginazione e funzioni rotte, ripristinata la versione vecchia. Non rifarlo.
+- Contenuto alto in più fa rimpicciolire tutto il pannello (`fitS`): ridurre i pulsanti vicini.
+- `<i>` dentro `.tm` ha già uno stile che manda il testo in verticale: usare `<span>`.
+
+---
+
+# Precedente (11-12/12, note tecniche ancora utili)
 
 La cancellazione automatica del 22/12/2026 è stata annullata il 16/12/2026: la cartella resta. Il file buono è `estrazione-squadre.html`.
 
