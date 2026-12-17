@@ -1,2 +1,2 @@
-2026-12-17 · Fatto: pausa sigaretta di 10 minuti (dopo Divisione interna), angoli, tasti nascosti, squadre, persone una alla volta (solo sul Mac).
-Resta: ok di Alfredo, video titolo Bolla, punti 8-12 (gettoni doppi per primo), pubblicazione solo con sì.
+2026-12-18 · Corretto: vite dei maestri (Franz 9, Assia 8, Veronica 9, Fabrizio 10), squadre 10 e 10; quadratini su una riga; ingresso pausa.
+Resta: Joe→John, gettoni doppi, punti 8, 11, 12; caricare su GitHub solo con sì.
