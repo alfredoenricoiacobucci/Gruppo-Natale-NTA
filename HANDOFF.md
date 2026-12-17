@@ -10,7 +10,13 @@
 6. Divisione interna: nei riquadri degli scontri «Imita X» + 2 parole sempre visibili (`PAROLE`, `nota`), layout invariato. NIENTE pulsante Regole.
 - Tolta la schermata elenco squadre (`#res`): `mostra()` va sempre a `mostraFaz()`.
 
+- Aggiunta (17/12): Turista con riquadro grande, solo play (`.turplay`, `turFine`, classe `turattesa`), squadre a video finito; riquadri dissing ridisposti (`.tm:has(.nota)`). Da confermare.
+
 ## Da confermare
+- Ultimo (17/12): copia WhatsApp eliminata (le righe sotto che la citano sono superate). Gioco 2 suona solo `bolla.mp3` accanto alla pagina (Alfredo la deve fornire; per pubblicare online va caricata anche lei o incorporata). Filmato titolo g1 = acqua che bolle (`corto/video.py`; sorgente da riscaricare da Commons; rifare il PDF crediti). Reset `.azz`; prova con `?prova` e tasto `#pRifai`.
+- Ultimo (17/12): gioco 2 = «Bolla bollente», lettore audio in `#turbox` (IndexedDB `bolla`), video Turista tolto; squadre a canzone finita. `estrazione-squadre-whatsapp.html` NON aggiornata con questo: superata, chiedere se tenerla. Testo di apertura del gioco 2 ancora quello del viaggio in Egitto.
+- `estrazione-squadre-whatsapp.html` = copia del 17/12 + pulsante «Chiamata WhatsApp» (`chiama()`, getDisplayMedia sulla finestra). Provata solo con flusso finto. Le modifiche successive vanno fatte in entrambi i file finché Alfredo non sceglie.
+- Ultimo giro 17/12: schede numerate 1-6 (asta = 4), icona accanto al nome (testata e riquadri dissing), parole del dissing piccole e nel colore squadra. Chiesta videochiamata dal telefono nel riquadro Turista: proposta, non fatta.
 - Punto 6 (ultimo consegnato): semifinali = parole Fase 1, finali = Fase 2; Gruppo n del documento = Squadra n.
 - Non controllati: totale punti con pareggi, nomi con squadre diseguali, urlo vero da AirDrop. Modifiche di oggi non passate al `revisore`.
 

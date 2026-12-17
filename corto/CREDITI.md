@@ -5,7 +5,7 @@
 | Dove | Titolo | Autore | Provenienza | Licenza |
 |---|---|---|---|---|
 | Immacolata | [Interior de la Catedral Basílica de la Inmaculada Concepción, Mazatlán, 24 de diciembre de 2022](https://commons.wikimedia.org/wiki/File:Interior_de_la_Catedral_Bas%C3%ADlica_de_la_Inmaculada_Concepci%C3%B3n,_Mazatl%C3%A1n,_24_de_diciembre_de_2022.webm) | DogeGamer2015MZT | Wikimedia Commons | CC BY-SA 4.0 |
-| Turista | [Les Pyramides, 1897](https://commons.wikimedia.org/wiki/File:Les_Pyramides,_1897.webm) | Alexandre Promio | Wikimedia Commons | pubblico dominio |
+| Bolla bollente | [Boiling water](https://commons.wikimedia.org/wiki/File:Boiling_water_-_2025_jan_9.webm) | Nesnad | Wikimedia Commons | CC BY 4.0 |
 | Divisione interna | [Anatolian Turkish sword fighters old footage training, part 2](https://commons.wikimedia.org/wiki/File:Anatolian_Turkish_sword_fighters_old_footage_training,_part_2.webm) | IsleOfDance (Mehmet Kaltiroglu) | Wikimedia Commons | CC BY-SA 4.0 |
 | Asta | [Shik Shak Shok - Belly Dancer & Arabic Sombaty Plus Darbuka ,Bandir and Sagat](https://commons.wikimedia.org/wiki/File:Shik_Shak_Shok_-_Belly_Dancer_%26_Arabic_Sombaty_Plus_Darbuka_,Bandir_and_Sagat.webm) | Arab Instruments | Wikimedia Commons | CC BY 3.0 |
 | Boss fight | [À la conquête du pôle (1912) par Georges Méliès](https://commons.wikimedia.org/wiki/File:%C3%80_la_conqu%C3%AAte_du_p%C3%B4le_(1912)_par_Georges_M%C3%A9li%C3%A8s.webm) | Georges Méliès | Wikimedia Commons | pubblico dominio |
