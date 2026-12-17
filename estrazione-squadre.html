@@ -664,6 +664,34 @@ body:has(#provaB:not([hidden])) .apf{padding-left:290px}
 .utx{border:0;background:none;font-weight:700;color:var(--soft);min-height:32px;text-decoration:underline}
 @media (prefers-reduced-motion:reduce){#titolo,#titolo h1,#introT span{animation-duration:.01s!important;animation-delay:0s!important}}
 @media(max-width:820px){.semi{grid-template-columns:minmax(0,1fr)}.ug{grid-template-columns:1fr 1fr}.ut{min-height:22vh}#apG{overflow:auto}#apA{display:none}}
+/* Seguito più grande */
+#storiaTop .storia{padding:2.6vh 2.2vw}
+#storiaTop .storia span{font-size:clamp(18px,1.6vw,32px);opacity:1}
+#storiaTop .storia p{font-size:clamp(30px,3vw,60px)!important}
+#storiaTop .storia.lunga p{font-size:clamp(20px,min(2vw,3.4vh),40px)!important}
+.par4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6vw;margin-bottom:2.4vh}
+.pcol{display:flex;flex-direction:column;gap:.8vh}
+.pcol h3{margin:0 0 .4vh;font-size:clamp(18px,1.7vw,32px);font-weight:800}
+.pch{display:flex;align-items:center;gap:.5em;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:.7vh .8vw;font:inherit;font-weight:800;font-size:clamp(14px,1.2vw,23px);text-align:left;min-height:4.2vh}
+.pch em{font-style:normal;min-width:1.8em;color:var(--c)}
+.pch.on{background:var(--c);border-color:var(--c);color:#fff}.pch.on em{color:#fff}
+.par4~.big4{height:auto!important;min-height:0!important}
+.par4~.big4 .tm.tall{height:auto!important;min-height:0!important;padding:2.2vh 1vw!important;gap:1vh!important}
+.par4~.big4 .tm.tall .ico{width:min(4.5vw,8vh)!important;height:min(4.5vw,8vh)!important}
+.par4.pieno{margin-bottom:0;gap:2vw}
+.par4.pieno .pcol{gap:1.6vh}.par4.pieno .pcol h3{font-size:clamp(26px,2.8vw,54px);margin-bottom:1vh}
+.par4.pieno .pch{font-size:clamp(20px,2vw,38px);padding:2.4vh 1vw;min-height:11vh;border-radius:16px;border-width:3px}
+#turslot{height:42vh;margin-bottom:1.6vh}
+#turslot~.big4{height:auto!important;min-height:0!important}
+#turslot~.big4 .tm.tall{height:auto!important;min-height:0!important;padding:2vh 1vw!important;gap:1vh!important}
+#turslot~.big4 .tm.tall .ico{width:min(4vw,7vh)!important;height:min(4vw,7vh)!important}
+#turbox{position:fixed;z-index:5;background:#000;border-radius:20px;overflow:hidden}
+#turbox video{width:100%;height:100%;object-fit:contain;background:#000}
+.turvuoto{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;color:#fff;border:4px dashed #fff;border-radius:20px;box-sizing:border-box;font-weight:800;font-size:clamp(24px,3vw,56px);cursor:pointer;text-align:center}.turvuoto small{font-size:.4em;opacity:.8}
+.turcambia{position:absolute;right:10px;top:10px;background:rgba(0,0,0,.6);color:#fff;border:1.5px solid #fff;border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;cursor:pointer}
+.nota{display:flex;flex-direction:column;gap:.35em;align-items:center;font-size:clamp(17px,1.55vw,30px);font-weight:700;line-height:1.15;text-align:center}
+.nota{width:100%}.nota .n1{font-weight:800;display:block}.nota .n2{font-weight:700;display:block;border-top:2px solid currentColor;padding-top:.3em;width:100%;font-size:1.08em}
+.nj.uno:not(.due) .nota{font-size:clamp(22px,2.3vw,44px)}
 </style>
 
 <canvas id="cielo" aria-hidden="true"></canvas>
@@ -768,7 +796,7 @@ function anima(){
   loadT=setTimeout(mostra,T*(1700+N*12));
 }
 
-function mostra(){if(!conf){ris.dr=null;mostraFaz();return}
+function mostra(){if(!conf)ris.dr=null;mostraFaz();return;
   vai('res');const r=$('res');r.classList.remove('show');
   const ORD=ris.faz?[0,1,2,3].sort((a,b)=>ris.faz[a]-ris.faz[b]||a-b):[0,1,2,3];
   $('teams').innerHTML=ORD.map(t=>[ris.sq[t],t]).map(([s,t])=>`<section class="team" data-sq="${t}" style="--c:${COLS[t]}"><div class="thead"><div class="tname"><span class="rki">${tIco(t)}</span><h2 contenteditable="plaintext-only" spellcheck="false" data-t="${t}" data-ph="${esc(ruoloNome(t)||'Squadra '+(t+1))}">${esc(names[t])}</h2></div>${ris.faz?`<div class="fzd">Fazione di ${esc(fazNome(ris.faz[t]))}</div><div class="rul">${esc(ruoloNome(t))}</div>`:''}<div class="mix">${ris.tot[t]} persone · ${ris.anni.map((y,i)=>`${labS(y)} ${s[i].length}`).join(' · ')}</div></div><div class="list">${s.map((l,i)=>l.length?`<div class="grp"><h3>${lab(ris.anni[i])}</h3><ul>${l.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:'').join('')}</div></section>`).join('');
@@ -792,7 +820,7 @@ function indietroTutto(){const tl=document.querySelector('#titolo:not(.via)');
   if(rv!=null){if(rv>0){rv--;passo()}else{rv=null;$('reveal').hidden=true}suona('passa');return}
   if(!$('stats').hidden){if(tab==='asta'&&!tl&&!fatto('asta')){const j=aperto??Math.max(0,sc.asta.findIndex(x=>x.t==null));if(j>0){aperto=j-1;suona('passa');rPanel();return}}
     const Q=SEQ(),i=Q.indexOf(tab);suona('passa');if(i===0){$('indietro').click();return}tab=i<0?ultimoTab:Q[i-1];rRank();rPanel();return}
-  if(!$('faz').hidden){if(busy)return;const d=ris.dr;if(conf||!d){mostra();return}
+  if(!$('faz').hidden){if(busy)return;const d=ris.dr;if(conf)return;if(!d){mostra();return}
     if(d.k===4){d.k=3;d.st=2;d.fs=0;ris.faz=ris.ruolo=null;tinte()}else if(d.st>0)d.st--;else if(d.k>0){d.k--;d.st=2}else{mostra();return}
     suona('passa');rGiro();return}
   if(!$('load').hidden)return;
@@ -817,6 +845,7 @@ let sopra=null;const evid=el=>{if(sopra===el)return;sopra&&sopra.classList.remov
 addEventListener('dragover',e=>{e.preventDefault();evid(e.target.closest?e.target.closest('[data-sq]'):null)});
 addEventListener('dragleave',e=>{if(!e.relatedTarget)evid(null)});
 addEventListener('drop',e=>{e.preventDefault();const q=e.target.closest&&e.target.closest('[data-sq]');evid(null);const F=[...(e.dataTransfer.files||[])];if(!F.length)return;
+  {const v=F.find(f=>/^video\//.test(f.type)||/\.(mp4|mov|m4v|webm)$/i.test(f.name));if(v&&!q&&!turBox.hidden&&!document.querySelector('#titolo:not(.via)')){turista(v);return}}
   if(document.querySelector('#titolo:not(.via)')){const f=F.find(f=>/^video\//.test(f.type)||/\.(mp4|mov|m4v|webm)$/i.test(f.name));if(f)arrivaVideo(f,tab);else toast('Qui va un video');return}
   const A=F.filter(eAudio);if(A.length)arrivaAudio(A,q?+q.dataset.sq:null)});
 const RUOLI=[['Sicari','Cacciatori'],['Custodi','Mercanti']];
@@ -842,7 +871,10 @@ function rSpot(){const d=ris.dr,k=d.fs-5,NO=ordNomi(),t=NO[k],f=d.faz[t];
 const pref=(t,u)=>T4.filter(x=>x<t);
 const fazForz=t=>{const d=ris.dr,p=pref(t);return [0,1].some(f=>p.filter(u=>d.faz[u]===f).length===2)};
 const ruoForz=t=>{const d=ris.dr;return pref(t).some(u=>d.faz[u]===d.faz[t])};
-function fitG(){const l=$('fzw').querySelector('.glist');if(!l)return;for(let fs=Math.round(innerHeight/24);fs>=12;fs--){l.style.setProperty('--fs',fs+'px');if(l.scrollHeight<=l.clientHeight+1&&l.scrollWidth<=l.clientWidth+1&&![...l.querySelectorAll('li')].some(e=>e.scrollWidth>e.clientWidth+1))return}}
+function fitG(){const l=$('fzw').querySelector('.glist');if(!l||!ris)return;const vero0=l.innerHTML,entra=()=>l.scrollHeight<=l.clientHeight+1&&l.scrollWidth<=l.clientWidth+1&&![...l.querySelectorAll('li')].some(e=>e.scrollWidth>e.clientWidth+1);
+  /* stessa misura per le quattro squadre: quella che sta nella squadra più numerosa */
+  let fs=Math.round(innerHeight/24);for(const q of ris.sq){l.innerHTML=q.map((x,i)=>x.length?`<div class="grp"><h3>${lab(ris.anni[i])}</h3><ul>${x.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:'').join('');for(;fs>12;fs--){l.style.setProperty('--fs',fs+'px');if(entra())break}}
+  l.innerHTML=vero0;l.style.setProperty('--fs',fs+'px')}
 addEventListener('resize',()=>{if(!$('faz').hidden)fitG()});
 /* sfondo di ogni squadra: notte col numero, poi la fazione, poi il mestiere */
 const CF=[['#d9473b','#d19a1d'],['#2f8f5b','#3a63c9']];
@@ -890,7 +922,7 @@ function fitR(){const L=[...$('fzw').querySelectorAll('.rlist')];if(!L.length)re
 addEventListener('resize',()=>{if(!$('faz').hidden)fitR()});
 const vale=h=>(h.dataset.k==='u'?urli:names)[h.dataset.t];
 function rRiep(){scena('');const d=ris.dr,w=$('fzw');w.classList.add('g');
-  w.innerHTML=`<div class="riep${ris.sq.some(q=>q.flat().length>13)?' tanti':''}">${[0,1].map(f=>`<div class="rfz"><h2>${esc(fazNome(f))}</h2><div class="rcols">${T4.filter(t=>d.faz[t]===f).sort((a,b)=>d.ruolo[a]-d.ruolo[b]).map(t=>`<div class="rc" data-sq="${t}" style="--c:${COLS[t]}"><div class="rh">${svgI(RK[f][d.ruolo[t]])}<b>${esc(RUOLI[f][d.ruolo[t]])}</b></div><h3 class="spn" contenteditable="plaintext-only" spellcheck="false" data-t="${t}" data-k="n" data-ph="Nome">${esc(names[t])}</h3><h3 class="spn spu" contenteditable="plaintext-only" spellcheck="false" data-t="${t}" data-k="u" data-ph="Urlo di battaglia">${esc(urli[t])}</h3><button class="urb" data-urlo="${t}"></button><div class="rlist">${ris.sq[t].flat().map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`).join('')}</div></div>`).join('')}</div>`;
+  w.innerHTML=`<div class="riep${ris.sq.some(q=>q.flat().length>13)?' tanti':''}">${[0,1].map(f=>`<div class="rfz"><h2>${esc(fazNome(f))}</h2><div class="rcols">${T4.filter(t=>d.faz[t]===f).sort((a,b)=>d.ruolo[a]-d.ruolo[b]).map(t=>`<div class="rc" data-sq="${t}" style="--c:${COLS[t]}"><div class="rh">${svgI(RK[f][d.ruolo[t]])}<b>${esc(RUOLI[f][d.ruolo[t]])}</b></div><h3 class="spn" contenteditable="plaintext-only" spellcheck="false" data-t="${t}" data-k="n" data-ph="Nome">${esc(names[t])}</h3><button class="urb" data-urlo="${t}"></button><div class="rlist">${ris.sq[t].flat().map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`).join('')}</div></div>`).join('')}</div>`;
   w.querySelectorAll('.riep .spn').forEach(h=>h.addEventListener('input',()=>{(h.dataset.k==='u'?urli:names)[h.dataset.t]=h.textContent.trim();h.classList.remove('err');try{localStorage.setItem('sq-nomi',JSON.stringify(names));localStorage.setItem('sq-urli',JSON.stringify(urli))}catch(e){}if(conf){salva();}}));
   segnaUrli();fitR();document.fonts&&document.fonts.ready.then(fitR);
   const e=[...w.querySelectorAll('.riep .spn')].find(h=>!vale(h));if(e&&!conf)e.focus();
@@ -996,7 +1028,7 @@ const hai=t=>TOK.map((_,i)=>GIOCHI.filter((_,g)=>posG(g,t)===i+1).length);
 const rimasti=t=>hai(t).map((n,i)=>n-spesi(t)[i]);
 const spesaV=t=>spesi(t).reduce((a,n,i)=>a+n*TOK[i][2],0);
 const tabsOra=()=>[...SEQ().map(k=>[k,nomeTab(k)]),...(sc.rev?[['cla','Classifica']]:[])];
-const posG=(i,t)=>i===3?(fattoG(3)?1+T4.filter(u=>sc.vita[u]>sc.vita[t]).length:0):sc.rk[i].indexOf(t)+1;
+const posG=(i,t)=>i===0&&sc.p0?(sc.rk[0].length>=4?sc.p0[t]||0:0):i===3?(fattoG(3)?1+T4.filter(u=>sc.vita[u]>sc.vita[t]).length:0):sc.rk[i].indexOf(t)+1;
 const vinto=(i,t)=>posG(i,t)===1;
 const fatto=k=>/^g\d$/.test(k)?fattoG(+k[1]):k==='asta'?sc.asta.every(x=>x.t!=null):false;
 const CHK='<svg class="chk" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3L16.5 9"/></svg>';
@@ -1068,10 +1100,10 @@ function rPanel(){{const k=tab;if(!$('stats').hidden&&(k==='asta'||(/^g\d$/.test
     const key=lab+txt,nu=key!==lastSt;lastSt=key;
     $('storiaTop').innerHTML=`<div class="storia${w!=null&&giallo(w)?' scuro':''}${nu?' entra':''}${txt.length>190?' lunga':''}" style="--c:${w!=null?COLS[w]:'var(--ink)'}"><span>${esc(lab)}</span><p>${txt}</p></div>`}
   if(/^g\d$/.test(tab)){const i=+tab[1],r=sc.rk[i];const w=i===3?(fattoG(3)?OT().find(t=>posG(3,t)===1):null):r.length>=4?r[0]:null;
-    const bt=t=>{const p=posG(i,t);return `<button class="tm tall${p?' on':r.length>=4?' off':''}" style="--c:${COLS[t]}" data-a="rk" data-t="${t}" data-i="${i}">${p?`<em>${p}°</em>`:''}${tIco(t)}<span>${esc(nome(t))}</span></button>`};
+    const bt=t=>{const p=i===0&&sc.p0?sc.p0[t]:posG(i,t);return `<button class="tm tall${p?' on':r.length>=4?' off':''}" style="--c:${COLS[t]}" data-a="${i===0?'pos':'rk'}" data-t="${t}" data-i="${i}">${p?`<em>${p}°</em>`:''}${tIco(t)}<span>${esc(nome(t))}</span></button>`};
     const sl=(a,t,n,v,lab)=>`<div class="slots" aria-label="${lab}">${Array.from({length:n},(_,k)=>`<button class="sl${k<v?' on':''}" data-a="${a}" data-t="${t}" data-i="${k}" aria-label="${lab} ${k+1}"></button>`).join('')}</div>`;
     const boss=i===3?`<div class="four bossv">${OT().map(t=>`<div class="bf${finita(t)?' fine':''}" style="--c:${COLS[t]}">${finita(t)?`<strong>${vinse(t)?'Vinto':'Perso'}${abil(t)?` · ${abil(t)}`:''}</strong>`:''}<div><span class="lab">Vita squadra ${sc.vita[t]}/8</span>${sl('vita',t,8,sc.vita[t],'Vita squadra')}</div><div><span class="lab">Monete ${sc.mon[t]}/10</span>${sl('mon',t,10,sc.mon[t],'Moneta')}</div><div class="vb"><span class="lab">${esc(bossDi(t)||'Boss')} ${sc.vboss[t]}/8</span>${sl('vboss',t,8,sc.vboss[t],'Vita boss')}</div></div>`).join('')}</div>`:'';
-    h=`${boss}${i===4?ninja():i===2?dissing():i===3&&!fattoG(3)?'':i===3?`<div class="four bosspos">${OT().map(t=>{const p=posG(3,t);return `<div class="pr${p?' set':''}${p===1?' gold':''}" style="--c:${COLS[t]}"><b>${p?p+'°':'–'}</b><span class="pn">${tIco(t)}${esc(nome(t))}</span></div>`}).join('')}</div>`:`<div class="four big4">${OT().map(bt).join('')}</div>`}`}
+    h=`${i===0&&!parFatte()?parBlock():''}${i===1?'<div id="turslot"></div>':''}${boss}${i===4?ninja():i===2?dissing():i===3&&!fattoG(3)?'':i===3?`<div class="four bosspos">${OT().map(t=>{const p=posG(3,t);return `<div class="pr${p?' set':''}${p===1?' gold':''}" style="--c:${COLS[t]}"><b>${p?p+'°':'–'}</b><span class="pn">${tIco(t)}${esc(nome(t))}</span></div>`}).join('')}</div>`:(i===0&&!parFatte()?'':`<div class="four big4">${OT().map(bt).join('')}</div>`)}`}
   if(tab==='tok')h=`<table class="g">${head('Gettone')}<tbody>${TOK.map(([k,n,v],i)=>`<tr><td><span class="tk">${ico(k)}${n} <span class="max">${v} ${v===1?'punto':'punti'}</span></span></td>${OT().map(t=>`<td>${step('tok',`data-t="${t}" data-i="${i}"`,sc.tok[t][i])}</td>`).join('')}</tr>`).join('')}${sc.asta.some(x=>x.t!=null)?`<tr><td>Spesi all'asta</td>${OT().map(t=>`<td class="toks">${TOK.map(([k],i)=>spesi(t)[i]?`<span>${ico(k)}${spesi(t)[i]}</span>`:'').join('')}</td>`).join('')}</tr>`:''}${sc.rev?`<tr class="sum"><td>Punti</td>${OT().map(t=>`<td>${c.pts[t]}</td>`).join('')}</tr>`:''}</tbody></table>`;
   $('panel').innerHTML=h}
 function accNinja(){const a=sc.asta.map(x=>x.t);if(a.includes(null))return null;return [[a[3],a[2]],[a[0],a[1]]]}
@@ -1084,7 +1116,7 @@ function ninja(){const acc=accNinja(),n=sc.nj;if(acc&&JSON.stringify(acc)!==JSON
 const dSF=()=>{const R=(f,r)=>T4.find(t=>ris.faz[t]===f&&ris.ruolo[t]===r);return [[R(0,0),R(0,1)],[R(1,0),R(1,1)]]};
 function rkDis(){const q=sc.ds,sf=dSF();if(q.f==null||q.f3==null||q.sfw.includes(null)){sc.rk[2]=[];return}const fl=q.sfw.find(t=>t!==q.f),l=sf.map((p,k)=>p.find(t=>t!==q.sfw[k])),l3=l.find(t=>t!==q.f3);sc.rk[2]=[q.f,fl,q.f3,l3]}
 function dissing(){if(!ris.faz)return '';const q=sc.ds,sf=dSF(),los=k=>q.sfw[k]==null?null:sf[k].find(t=>t!==q.sfw[k]),okF=q.sfw[0]!=null&&q.sfw[1]!=null;
-  const b=(t,a,k,w,ok)=>t==null?'<div class="tm ph"></div>':`<button class="tm${w===t?' on':w!=null?' off':''}" style="--c:${COLS[t]}" data-a="${a}" data-t="${t}" data-i="${k}"${ok?'':' disabled'}>${tIco(t)}<span>${esc(nome(t))}</span></button>`;
+  const b=(t,a,k,w,ok)=>t==null?'<div class="tm ph"></div>':`<button class="tm${w===t?' on':w!=null?' off':''}" style="--c:${COLS[t]}" data-a="${a}" data-t="${t}" data-i="${k}"${ok?'':' disabled'}>${tIco(t)}<span>${esc(nome(t))}</span>${nota(t,a==='dsf'?1:2)}</button>`;
   const m=(lab,ts,a,k,w,ok)=>`<div class="mc"><span class="lb">${lab}</span>${ts.map(t=>b(t,a,k,w,ok)).join('')}</div>`;
   return uno('g2',[[m('Semifinale · Erode',sf[0],'dsf',0,q.sfw[0],true),q.sfw[0]!=null],[m('Semifinale · Gesù',sf[1],'dsf',1,q.sfw[1],true),q.sfw[1]!=null],[m('Finale 3°-4° posto',[los(0),los(1)],'df3',0,q.f3,okF),q.f3!=null],[m('Finale 1°-2° posto',[q.sfw[0],q.sfw[1]],'dff',0,q.f,okF),q.f!=null]])}
 let hold=null,holdT,lastUno='';function setHold(k,i){hold={k,i};clearTimeout(holdT);holdT=setTimeout(()=>{hold=null;if(tab===k)rPanel()},1100)}
@@ -1101,10 +1133,28 @@ function decidiAsta(j){const x=sc.asta[j];if(x.t!=null)return;const b=BID(x),ok=
   if(ok.length===1){assegnaAsta(j,ok[0]);salva();rRank();rPanel();return}
   if(!mx){if(ancora('asta'+j,'Nessuna offerta · ancora Invio per andare avanti'))vaiAvanti();return}const top=ok.filter(t=>(b[t]||0)===mx);if(top.length>1){suona('no');toast('Pareggio: rilanciate');return}
   assegnaAsta(j,top[0]);salva();rRank();rPanel()}
+/* Immacolata: per ogni parametro, l'ordine delle quattro squadre */
+const PARAM=['Altezza','Creatività','Nataliziosità','Stabilità'];
+const parPieno=()=>(sc.par||[]).filter(r=>r.length>=4).length===4;
+const parFatte=()=>sc.rk[0].length>=4||parPieno();
+function parBlock(){const P=sc.par||(sc.par=[[],[],[],[]]);
+  return `<div class="par4 pieno">${PARAM.map((n,i)=>`<div class="pcol"><h3>${n}</h3>${OT().map(t=>{const k=P[i].indexOf(t);return `<button class="pch${k>=0?' on':''}" style="--c:${COLS[t]}" data-a="par" data-i="${i}" data-t="${t}"><em>${k>=0?k+1+'°':''}</em>${esc(nome(t))}</button>`}).join('')}</div>`).join('')}</div>`}
+/* quando le quattro categorie sono complete: somma delle posizioni; stessa somma = stessa posizione (1-2-2-3) */
+function calcolaImm(){const P=sc.par,som=t=>P.reduce((a,r)=>a+r.indexOf(t)+1,0),vals=[...new Set(T4.map(som))].sort((a,b)=>a-b);
+  const p0=T4.map(t=>vals.indexOf(som(t))+1);sc.p0=p0;sc.rk[0]=T4.slice().sort((x,y)=>p0[x]-p0[y]||x-y);
+  const w=T4.find(t=>p0[t]===1);if(urA[w])urlo(w);else{stopUrlo();voce(w)}}
+/* Divisione interna: imitazione e parole di ogni squadra, sempre visibili (Gruppo n = Squadra n) */
+const PAROLE=[['Gaia Giorgetti',['ghirlanda','pausa caffè'],['elfo','bolla']],['Alessandro Sellitri',['pupazzo di neve','bombolone'],['grinch','tronchi']],['Michela Giulietti',['biscotto','panari'],['Babbo Natale','proiezione']],['Salvatore Cestone',['renna','lettere'],['panettone','plotter']]];
+const nota=(t,fase)=>{const [chi,a,b]=PAROLE[t];return `<span class="nota"><span class="n1">Imita ${esc(chi)}</span><span class="n2">${(fase===1?a:b).map(esc).join(' · ')}</span></span>`};
 function cambia(e){
   const b=e.target.closest('button[data-a]');if(!b||b.disabled)return;const a=b.dataset.a,t=+b.dataset.t,i=+b.dataset.i,d=+b.dataset.d||0;
   const boss0=fattoG(3);
-  if(a==='rk'){const r=sc.rk[i],k=r.indexOf(t);if(k>=0)r.splice(k);else if(r.length<4){r.push(t);if(r.length===3)r.push(T4.find(x=>!r.includes(x)))}}
+  if(a==='par'){const P=sc.par||(sc.par=[[],[],[],[]]),r=P[i],k=r.indexOf(t);if(k>=0)r.splice(k);else if(r.length<4){r.push(t);if(r.length===3)r.push(T4.find(x=>!r.includes(x)))}
+    if(k>=0){stopUrlo();suona('giu')}else if(r.length===1||(r.length===4&&r[0]===t)){if(urA[t])urlo(t);else{stopUrlo();voce(t)}}else voce(t);
+    if(parPieno()&&sc.rk[0].length<4)calcolaImm()}
+  else if(a==='pos'){const p0=sc.p0||(sc.p0=[0,0,0,0]);p0[t]=(p0[t]+1)%5;sc.rk[0]=p0.every(x=>x>0)?T4.slice().sort((x,y)=>p0[x]-p0[y]||x-y):[];
+    if(p0[t]===1){if(urA[t])urlo(t);else{stopUrlo();voce(t)}}else if(p0[t]>0)voce(t);else{stopUrlo();suona('giu')}}
+  else if(a==='rk'){const r=sc.rk[i],k=r.indexOf(t);if(k>=0)r.splice(k);else if(r.length<4){r.push(t);if(r.length===3)r.push(T4.find(x=>!r.includes(x)))}}
   else if(a==='nsf'){const n=sc.nj;n.sfw[i]=n.sfw[i]===t?null:t;n.f=null;n.f3=null;rkNinja();setHold('g4',0)}
   else if(a==='njgo'){hold={k:b.dataset.k,i};clearTimeout(holdT)}
   else if(a==='dsf'){const q=sc.ds;q.sfw[i]=q.sfw[i]===t?null:t;q.f=null;q.f3=null;rkDis();setHold('g2',0)}
@@ -1462,6 +1512,21 @@ const db=()=>new Promise((ok,ko)=>{const r=indexedDB.open('sq-urli-audio',1);r.o
 async function dbFa(f){const d=await db();return new Promise((ok,ko)=>{const t=d.transaction('a','readwrite'),q=f(t.objectStore('a'));t.oncomplete=()=>{d.close();ok(q&&q.result)};t.onerror=()=>{d.close();ko(t.error)}})}
 const viPronti=(async()=>{for(const k of ['g0','g1','g2','asta','g3','g4'])try{const x=await dbFa(s=>s.get('v-'+k));if(x)miei[k]=URL.createObjectURL(x.dati)}catch(e){}})();
 const urPronti=(async()=>{try{const tutti=await Promise.all([0,1,2,3].map(t=>dbFa(s=>s.get(t))));if(prova)return;await Promise.all(tutti.map(async(x,t)=>{if(x)try{urA[t]={nome:x.nome,buf:await decodifica(x.dati.slice(0))}}catch(e){}}));segnaUrli()}catch(e){}})();
+/* Turista: riquadro video dentro il gioco (resta acceso mentre si cliccano le squadre) */
+const turBox=document.createElement('div');turBox.id='turbox';turBox.hidden=true;
+turBox.innerHTML='<label class="turvuoto">Trascina qui il video del Turista<small>oppure clicca per sceglierlo</small></label><video controls playsinline controlslist="nofullscreen" hidden></video><label class="turcambia" hidden>Cambia video</label><input type="file" accept="video/*,.mov,.mp4,.m4v" hidden>';
+document.body.appendChild(turBox);
+const turV=turBox.querySelector('video'),turF=turBox.querySelector('input'),turVuoto=turBox.querySelector('.turvuoto'),turCamb=turBox.querySelector('.turcambia');
+let turU='';
+function turMostra(u){turU=u;turV.src=u;turV.hidden=!u;turVuoto.hidden=!!u;turCamb.hidden=!u}
+async function turista(f){const u=URL.createObjectURL(f);if(turU)URL.revokeObjectURL(turU);turMostra(u);turV.play().catch(()=>{});
+  dbFa(s=>s.put({dati:f},'turista')).catch(()=>toast('Video non salvato: si perde se ricarichi'))}
+turVuoto.onclick=()=>turF.click();turCamb.onclick=()=>turF.click();turF.onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)turista(f)};
+(async()=>{try{const x=await dbFa(s=>s.get('turista'));if(x&&!turU)turMostra(URL.createObjectURL(x.dati))}catch(e){}})();
+function posTur(){const s=document.getElementById('turslot'),su=s&&tab==='g1'&&!$('stats').hidden&&!document.querySelector('#titolo:not(.via)')&&$('reveal').hidden;
+  if(!su){if(!turBox.hidden){turBox.hidden=true;turV.pause()}return}
+  const r=s.getBoundingClientRect();turBox.hidden=false;turBox.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`}
+(function giro(){posTur();requestAnimationFrame(giro)})();
 function svuotaUrli(){stopUrlo();urA=[null,null,null,null];if(!prova)dbFa(s=>{for(const t of [0,1,2,3])s.delete(t)}).catch(()=>{})}
 async function metti(t,f){try{const dati=await f.arrayBuffer(),buf=await decodifica(dati.slice(0));urA[t]={nome:f.name,buf};
     if(!prova)dbFa(s=>s.put({nome:f.name,dati},t)).catch(()=>toast('Urlo non salvato: si perde se ricarichi'));segnaUrli();urlo(t);return true}
