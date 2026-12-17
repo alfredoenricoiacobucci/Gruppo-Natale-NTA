@@ -28,7 +28,7 @@ Pagina `estrazione-squadre.html` da proiettare alla festa di Natale: modifiche c
 
 ## Prossimi passi
 0. **Domanda aperta:** titolo Bolla bollente con cartone disegnato (omino travolto da palla gigante, consigliato) o video fornito da Alfredo? Intanto resta la pentola.
-7. Pausa sigaretta: timer 5 min, sigaretta che si consuma, tra Divisione interna e Asta. Chiedere: scheda nuova o tutto schermo da pulsante?
+7. FATTO 17/12: pausa sigaretta 10 minuti, a tutto schermo tra Divisione interna e Asta (`#pausa`, `pausaSiga`), suono alla fine e resta lì.
 8. Gettoni doppi: 1° 2 ostie (8), 2° 2 croci (6), 3° 2 mani (4), 4° 2 pesci (2). Asta invariata.
 9. Boss fight: Joe → John Gaeta; «monete» → «Energia» col fulmine; classifica in ordine di chi batte prima il boss, chi perde 0; a schermo: Assia «Tre mani, zero passi», Fabrizio «Una mano, riposizionamento dopo attacco senza passi», Veronica «Una mano, due passi», Franz «Due mani, un passo» (anche abilità premio).
 10. Scontro finale: via il torneo, tutti contro tutti 7 per squadra, primo cliccato 4°, ultimo rimasto 1° (8 punti); poi le abilità vinte.

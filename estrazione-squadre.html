@@ -720,7 +720,79 @@ body:has(#provaB:not([hidden])) .apf{padding-left:290px}
 #reveal.alto{padding:4vh 0!important;box-sizing:border-box;gap:0}
 #reveal.alto .cf{flex:1;min-height:0;gap:2vh}#reveal.alto .cr{flex:1;min-height:0;font-size:clamp(20px,min(2.6vw,4.6vh),56px);padding-top:0;padding-bottom:0}
 #reveal.alto .cr.f1{flex:1.8;margin:0;font-size:clamp(28px,min(3.8vw,6.6vh),84px)}
+
+/* stessa stondatura di semifinali e finali su tutti i riquadri da cliccare */
+.pch,.par4.pieno .pch,.tm,.nj.uno .tm,.bracket .tm,.pr,.podio .pr,.bracket .pr,.bt,.pm,#turbox,.turvuoto{border-radius:28px!important}
+/* tasti di titolo e censimento: si vedono solo col cursore sopra */
+#riprendi,#introGo,#apGo{opacity:0;transition:opacity .2s}
+#riprendi:hover,#introGo:hover,#apGo:hover,#riprendi:focus-visible,#introGo:focus-visible,#apGo:focus-visible{opacity:1}
+
+/* schermata squadre: intestazione compatta (icona, ruolo, nome, urlo), riga, nomi */
+#faz:has(.riep){padding:6vh 4vw 4vh}
+.riep{gap:0}
+.rfz{padding:0 2.2vw}
+.rfz:first-child{padding-left:0}
+.rfz+.rfz{padding-right:0;border-left:2px solid color-mix(in srgb,currentColor 14%,transparent)}
+.riep .rfz h2{margin:0 0 4.5vh;font-size:clamp(34px,min(3.8vw,6.4vh),76px)}
+.riep .rcols{gap:2vw}
+.riep .rc{gap:0}
+.riep .rh{gap:1.6vh;font-size:clamp(16px,min(1.7vw,2.9vh),34px);letter-spacing:-.02em}
+.riep .rh .ico{width:min(30cqi,12vh)!important;height:min(30cqi,12vh)!important}
+.riep .spn{margin-top:.8vh!important;border-bottom:0!important;font-size:min(11.5cqi,6.2vh,60px)!important}
+.riep .urb{margin-top:1.6vh;min-height:max(38px,5vh);padding:0 1.6vw;border-width:2px}
+.riep .urb svg{width:max(22px,2.8vh);height:max(22px,2.8vh)}
+.riep .rlist{margin-top:2.6vh;padding-top:2.6vh;border-top:4px solid var(--c)}
+
+/* "+ Nome": visibile solo col cursore sopra, o mentre si sta scrivendo */
+.apn:focus{opacity:0}.apn:hover,.apn:focus:not(:placeholder-shown){opacity:1}
+
+/* stessa distanza: riquadro storia -> nomi squadre -> tasti dei giochi */
+#stats #rank{margin-top:3.6vh}
+
+/* pausa sigaretta */
+#pausa{position:fixed;inset:0;z-index:45;background:linear-gradient(#070b1c,#1b2350);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9vh;padding:4vh 5vw}
+#pausa[hidden]{display:none}
+#pausaH{margin:0;font-size:min(7vw,11vh);font-weight:800;letter-spacing:-.035em;line-height:1}
+#pausaT{font-size:min(14vw,22vh);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.siga{display:flex;width:min(78vw,1200px);height:min(8vh,6vw)}
+.siga i{display:block;height:100%}
+.siga .filtro{width:22%;background:radial-gradient(circle,#b9772f 18%,transparent 20%) 0 0/1.6vh 1.6vh,#d9974a;border-radius:999px 0 0 999px;border-right:6px solid #ffd35e}
+.siga .canna{position:relative;flex:1}
+.siga .carta{width:calc(var(--r)*100%);background:linear-gradient(#fff,#f2efe8 60%,#cfc9bd)}
+.siga .cenere,.siga .brace{position:absolute;top:0;left:calc(var(--r)*100%)}
+.siga .cenere{width:calc(var(--b)*7%);background:radial-gradient(circle,#d8d8d8 25%,transparent 30%) 0 0/1.3vh 1.3vh,#8d8d92;border-radius:0 40% 55% 0}
+.siga .brace{width:1.4vh;margin-left:-.7vh;border-radius:40%;background:#ff6a1f;box-shadow:0 0 3vh .8vh rgba(255,106,31,.55);animation:brace 1.6s ease-in-out infinite}
+.siga .fumo{position:absolute;left:calc(var(--r)*100%);top:0}
+.siga .fumo b{position:absolute;left:-2vh;top:-2vh;width:4vh;height:4vh;border-radius:50%;background:rgba(255,255,255,.3);filter:blur(1.4vh);opacity:0;animation:fumo 4s ease-out infinite}
+.siga .fumo b:nth-child(2){animation-delay:.8s}.siga .fumo b:nth-child(3){animation-delay:1.6s}.siga .fumo b:nth-child(4){animation-delay:2.4s}.siga .fumo b:nth-child(5){animation-delay:3.2s}
+@keyframes fumo{0%{transform:none;opacity:0}15%{opacity:1}100%{transform:translate(5vh,-18vh) scale(3.2);opacity:0}}
+@keyframes brace{50%{opacity:.6}}
+#pausa.spenta .brace,#pausa.spenta .fumo{display:none}
+#pausaVia{position:absolute;right:max(4vw,16px);bottom:max(3vh,16px);width:64px;height:64px;padding:0;justify-content:center;background:#fff;color:#000;border-color:#fff;opacity:0;transition:opacity .2s}
+#pausaVia:hover,#pausaVia:focus-visible{opacity:1}
+@media (prefers-reduced-motion:reduce){.siga .fumo{display:none}.siga .brace{animation:none}}
 </style>
+
+<div id="pausa" role="dialog" aria-label="Pausa sigaretta" hidden>
+<h2 id="pausaH">Pausa sigaretta</h2>
+<div class="siga" aria-hidden="true"><i class="filtro"></i><span class="canna"><i class="carta"></i><i class="cenere"></i><i class="brace"></i><span class="fumo"><b></b><b></b><b></b><b></b><b></b></span></span></div>
+<div id="pausaT" role="timer">10:00</div>
+<button class="btn" id="pausaVia" aria-label="Avanti" title="Avanti (Invio)"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
+</div>
+<script>
+/* pausa sigaretta, tra Divisione interna e Asta. Sta prima del resto perché i suoi tasti vengano letti per primi */
+(()=>{const DUR=600e3,el=document.getElementById('pausa'),T=document.getElementById('pausaT'),H=document.getElementById('pausaH');
+let fine=0,giro=0,dopo=null,suonato=false;
+const disegna=()=>{const r=Math.max(0,fine-Date.now()),s=Math.ceil(r/1000);el.style.setProperty('--r',r/DUR);el.style.setProperty('--b',Math.min(1,(1-r/DUR)*12));
+  T.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');el.classList.toggle('spenta',!r);H.textContent=r?'Pausa sigaretta':'Si ricomincia';
+  if(!r&&!suonato){suonato=true;suona('accordo')}};
+window.pausaChiudi=azzera=>{el.hidden=true;clearInterval(giro);if(azzera)fine=0};
+window.pausaSiga=f=>{dopo=f;if(!fine||fine<=Date.now()){fine=Date.now()+DUR;suonato=false}el.hidden=false;disegna();clearInterval(giro);giro=setInterval(disegna,250)};
+const avanti=()=>{pausaChiudi(true);dopo&&dopo()};
+document.getElementById('pausaVia').onclick=avanti;
+addEventListener('keydown',e=>{if(el.hidden||e.metaKey||e.ctrlKey||/^[pf]$/i.test(e.key))return;e.preventDefault();e.stopImmediatePropagation();if(e.repeat)return;
+  if(e.key==='Enter'||e.key==='ArrowRight')avanti();else if(e.key==='ArrowLeft'||e.key==='Escape')pausaChiudi()},true)})();
+</script>
 
 <canvas id="cielo" aria-hidden="true"></canvas>
 <section class="screen" id="soglia"><button id="apri" aria-label="Schermo intero"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg></button></section>
@@ -901,10 +973,10 @@ function rSpot(){const d=ris.dr,k=d.fs-5,NO=ordNomi(),t=NO[k],f=d.faz[t];
 const pref=(t,u)=>T4.filter(x=>x<t);
 const fazForz=t=>{const d=ris.dr,p=pref(t);return [0,1].some(f=>p.filter(u=>d.faz[u]===f).length===2)};
 const ruoForz=t=>{const d=ris.dr;return pref(t).some(u=>d.faz[u]===d.faz[t])};
-function fitG(){const l=$('fzw').querySelector('.glist');if(!l||!ris)return;const vero0=l.innerHTML,entra=()=>l.scrollHeight<=l.clientHeight+1&&l.scrollWidth<=l.clientWidth+1&&![...l.querySelectorAll('li')].some(e=>e.scrollWidth>e.clientWidth+1);
+function fitG(){const l=$('fzw').querySelector('.glist');if(!l||!ris)return;const vero0=[...l.childNodes],entra=()=>l.scrollHeight<=l.clientHeight+1&&l.scrollWidth<=l.clientWidth+1&&![...l.querySelectorAll('li')].some(e=>e.scrollWidth>e.clientWidth+1);
   /* stessa misura per le quattro squadre: quella che sta nella squadra più numerosa */
   const prova1=c=>{l.style.columns=c;let fs=Math.round(innerHeight/13);for(const q of ris.sq){l.innerHTML=q.map((x,i)=>x.length?`<div class="grp"><h3>${lab(ris.anni[i])}</h3><ul>${x.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:'').join('');for(;fs>12;fs--){l.style.setProperty('--fs',fs+'px');if(entra())break}}return fs};
-  const due=prova1(2),tre=prova1(3),c=due>=tre?2:3;l.style.columns=c;l.innerHTML=vero0;l.style.setProperty('--fs',(Math.max(due,tre)-3)+'px')}
+  const due=prova1(2),tre=prova1(3),c=due>=tre?2:3;l.style.columns=c;l.replaceChildren(...vero0);l.style.setProperty('--fs',(Math.max(due,tre)-3)+'px')}
 addEventListener('resize',()=>{if(!$('faz').hidden)fitG()});
 /* sfondo di ogni squadra: notte col numero, poi la fazione, poi il mestiere */
 const CF=[['#d9473b','#d19a1d'],['#2f8f5b','#3a63c9']];
@@ -944,7 +1016,7 @@ function rGiro(nuovo){const d=ris.dr,t=d.k,f=d.faz[t],r=d.ruolo[t],fR=d.st>=1,rR
   const h=w.querySelector('.spn');if(h){h.addEventListener('input',()=>{names[t]=h.textContent.trim();h.classList.remove('err');try{localStorage.setItem('sq-nomi',JSON.stringify(names))}catch(e){}});
     h.focus();const rg=document.createRange();rg.selectNodeContents(h);rg.collapse(false);const sl=getSelection();sl.removeAllRanges();sl.addRange(rg)}
   if(nuovo){w.querySelector('.gmain').animate(reduce?[{opacity:0},{opacity:1}]:[{opacity:0,transform:'translateX(4%)'},{opacity:1,transform:'none'}],{duration:reduce?200:520,easing:EO});
-    nomiAn=[];if(!reduce){let j=0;w.querySelectorAll('.grp').forEach(g=>{const hh=g.querySelector('h3');nomiAn.push(hh.animate([{opacity:0},{opacity:1}],{duration:200,easing:'ease',delay:250+j*200,fill:'backwards'}));g.querySelectorAll('li').forEach(l=>nomiAn.push(l.animate([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],{duration:280,easing:EO,delay:250+(j++)*200,fill:'backwards'})))})}}}
+    nomiAn=[];{let j=0;w.querySelectorAll('.grp').forEach(g=>{const hh=g.querySelector('h3');nomiAn.push(hh.animate([{opacity:0},{opacity:1}],{duration:200,easing:'ease',delay:300+j*350,fill:'backwards'}));g.querySelectorAll('li').forEach(l=>nomiAn.push(l.animate(reduce?[{opacity:0},{opacity:1}]:[{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],{duration:260,easing:EO,delay:300+(j++)*350,fill:'backwards'})))})}}}
 let nomiAn=[];
 const pop=e=>(suona('scelto'),e).animate(reduce?[{opacity:0},{opacity:1}]:[{transform:'scale(.85)',opacity:0},{transform:'scale(1.1)',opacity:1,offset:.6},{transform:'none',opacity:1}],{duration:reduce?200:460,easing:EO});
 async function gira(el,vals,set,n=14){if(reduce)return;el.classList.remove('q');let dl=60;for(let i=0;i<n;i++){if(salta)break;suona('giro',i);set(vals[i%vals.length]);await pausa(dl);dl*=1.17}}
@@ -1085,7 +1157,7 @@ function prossimo(){if(pronto())return['rivela',sc.rev?'Rivedi la classifica':'R
 addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.azz');if(!b)return;b.blur();if(!ancora('azz','Cancello appello e punti: premi ancora per ricominciare'))return;
   if(!prova)['sq-stato','sq-appello','sq-nomi','sq-urli'].forEach(k=>localStorage.removeItem(k));location.href=location.pathname});
 let anc=['',0];const ancora=(k,m)=>{if(anc[0]===k&&Date.now()-anc[1]<6000){anc=['',0];return true}anc=[k,Date.now()];suona('no');toast(m);return false};
-function vaiAvanti(){if(/^g\d$/.test(tab)&&!sc.vis.includes(+tab[1])&&!fatto(tab)){svela(tab);rRank();rPanel();return}const nx=prossimo();if(!nx)return;if(nx[0]==='rivela'){if(!pronto()&&!ancora('cla','Manca: '+GIOCHI.filter((_,i)=>!fattoG(i)).join(', ')+' · ancora Invio per la classifica'))return;rivela();return}tab=nx[0];svela(tab);rRank();rPanel()}
+function vaiAvanti(){if(/^g\d$/.test(tab)&&!sc.vis.includes(+tab[1])&&!fatto(tab)){svela(tab);rRank();rPanel();return}const nx=prossimo();if(!nx)return;if(tab==='g2'&&nx[0]==='asta'&&!fatto('asta')){pausaSiga(()=>{tab='asta';svela(tab);rRank();rPanel()});return}if(nx[0]==='rivela'){if(!pronto()&&!ancora('cla','Manca: '+GIOCHI.filter((_,i)=>!fattoG(i)).join(', ')+' · ancora Invio per la classifica'))return;rivela();return}tab=nx[0];svela(tab);rRank();rPanel()}
 let ultimoTab='g0';
 /* filmati dietro ai titoli (corto/video.py); se uno non parte resta il nero */
 const sfondi={},sfondo=k=>{if(!(k in sfondi))try{sfondi[k]=VIDEO[k]?URL.createObjectURL(new Blob([Uint8Array.from(atob(VIDEO[k]),x=>x.charCodeAt(0))],{type:'video/mp4'})):''}catch(e){sfondi[k]=''}return sfondi[k]};
@@ -1218,7 +1290,7 @@ let prova=false,pi=0;
 {const _s=Storage.prototype.setItem,_r=Storage.prototype.removeItem;Storage.prototype.setItem=function(k,v){if(prova&&/^sq-/.test(k))return;return _s.call(this,k,v)};Storage.prototype.removeItem=function(k){if(prova&&/^sq-/.test(k))return;return _r.call(this,k)}}
 const NOMI_F=['Renne Ribelli','Panettoni Feroci','Elfi in Sciopero','Zampognari Uniti'];
 const finti=()=>{const N=['Marta','Luca','Giulia','Paolo','Sara','Davide','Elena','Marco','Chiara','Andrea','Irene','Tommaso','Alice','Pietro','Noemi','Filippo'],C=['Rossi','Conti','Greco','Marini','Fabbri','Galli','Serra','Villa','Neri'];return Array.from({length:44},(_,i)=>({n:N[i%16]+' '+C[(i+Math.floor(i/16))%9],y:1+i%3}))};
-function entra(){if(!prova)urA=[null,null,null,null];prova=true;stopUrlo();stopMusica(.15);stopVoce();stopFilm();document.querySelectorAll('#titolo').forEach(x=>x.remove());$('provaB').hidden=false;$('provaM').hidden=true;$('reveal').hidden=true;rv=null;clearTimeout(typeof loadT!=='undefined'?loadT:0)}
+function entra(){pausaChiudi(true);if(!prova)urA=[null,null,null,null];prova=true;stopUrlo();stopMusica(.15);stopVoce();stopFilm();document.querySelectorAll('#titolo').forEach(x=>x.remove());$('provaB').hidden=false;$('provaM').hidden=true;$('reveal').hidden=true;rv=null;clearTimeout(typeof loadT!=='undefined'?loadT:0)}
 function fintoRis(){people=finti();GL=null;estrai();nuovaEstr();ris.dr.fs=4;ris.faz=ris.dr.faz;ris.ruolo=ris.dr.ruolo;names=NOMI_F.slice();urli=['','','',''];fazN=['',''];conf=true}
 function st(n,asta,tk,rev){stopFilm();entra();turFine=false;if(!ris||!ris.faz||names[0]!==NOMI_F[0])fintoRis();sc=nuovoSc();
   const RK=[[0,1,2,3],[1,0,3,2],[2,3,0,1]];for(let i=0;i<Math.min(n,3);i++)sc.rk[i]=RK[i].slice();if(n>=3){const q=sc.ds,sf=dSF();q.sfw=[sf[0][0],sf[1][0]];q.f=q.sfw[0];q.f3=sf[0][1];rkDis()}
@@ -1229,7 +1301,7 @@ function st(n,asta,tk,rev){stopFilm();entra();turFine=false;if(!ris||!ris.faz||n
   sc.rev=!!rev;aperto=null;lastSt='';tornaA=tk;stats()}
 function finale(k){st(5,true,'g4');rivela();rv=k;passo()}
 const STEPS=[['Titolo',()=>{entra();mostraIntro()}],['Censimento',()=>{entra();presenti=new Set();mostraAppello()}],['Sorteggio',()=>{entra();people=finti();GL=null;estrai();names=NOMI_F.slice();conf=false;anima()}],['Fazioni',()=>{entra();people=finti();GL=null;estrai();names=NOMI_F.slice();conf=false;ris.dr=null;mostraFaz()}],['Squadre',()=>{entra();fintoRis();mostra()}],
-  ['Gioco 1',()=>st(0,false,'g0')],['Gioco 1 fatto',()=>st(1,false,'g0')],['Gioco 2 fatto',()=>st(2,false,'g1')],['Gioco 3 fatto',()=>st(3,false,'g2')],
+  ['Gioco 1',()=>st(0,false,'g0')],['Gioco 1 fatto',()=>st(1,false,'g0')],['Gioco 2 fatto',()=>st(2,false,'g1')],['Gioco 3 fatto',()=>st(3,false,'g2')],['Pausa sigaretta',()=>{st(3,false,'g2');pausaSiga(()=>{tab='asta';svela(tab);rRank();rPanel()})}],
   ['Asta',()=>st(3,false,'asta')],['Asta fatta',()=>st(3,true,'asta')],['Boss fight',()=>st(3,true,'g3')],['Boss fight fatto',()=>st(4,true,'g3')],['Ninja',()=>st(4,true,'g4')],['Ninja fatto',()=>st(5,true,'g4')],
   ...[0,1,2,3,4,5].map(k=>['Classifica finale '+(k+1)+'/6',()=>finale(k)]),['Cortometraggio',()=>finale(6)]];
 function vaiStep(k){pi=Math.max(0,Math.min(STEPS.length-1,k));STEPS[pi][1]();$('pLab').textContent=(pi+1)+'/'+STEPS.length+' · '+STEPS[pi][0]}
