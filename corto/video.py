@@ -3,7 +3,7 @@ import subprocess,sys,os
 D=sys.argv[1];Q=os.path.join(os.path.dirname(os.path.abspath(__file__)),'video');os.makedirs(Q,exist_ok=True)
 # chiave: (file, pezzi [(inizio, durata)], ritaglio, larghezza, qualità)
 T={'g0':('g0.webm',[(121,4.5),(140,9)],'ih*16/9:ih',1280,29),
- 'g1':('g1.webm',[(2,14)],'960:540:560:330',960,27), # Bolla bollente
+ 'g1':('g1.mp4',[(6.8,4.7)],'896:504:0:0',960,27), # Bolla bollente: youtube.com/watch?v=XyA5h6ADW7c
  'g2':('g2.webm',[(13,4),(66,9)],'580:326:9:60',960,28),
  'asta':('asta.webm',[(126,12)],'ih*16/9:ih',960,28),
  'g3':('g3.webm',[(345,16)],'600:338:15:15',960,27),

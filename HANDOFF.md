@@ -47,4 +47,4 @@ Pagina `estrazione-squadre.html` da proiettare alla festa di Natale: modifiche c
 
 ## Altro, legato alla festa (fuori da questa cartella)
 - Documento festa: https://claude.ai/artifact/Guw7Lt77qozEP2HqfFv6Br (restano i «Dubbi»). Conto alla rovescia: `kit-festa.html`.
-- Manuale di Alto Valiriano (regalo): `~/Downloads/Manuale-Valiriano/`, rigenerare con `strumenti/make.sh`; resta la rilettura di Alfredo. Mappe e tavole fatte (A5): niente deve uscire dalla colonna o Chrome rimpicciolisce tutto il libro.
+- Manuale di Alto Valiriano (regalo): `~/Desktop/Manuale-Valiriano/`, rigenerare con `strumenti/make.sh`; resta la rilettura di Alfredo. Mappe e tavole fatte (A5): niente deve uscire dalla colonna o Chrome rimpicciolisce tutto il libro.
