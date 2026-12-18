@@ -1,2 +1,2 @@
-2026-12-18 · Fatto: versione di Giulia + 3 tasti ovunque, pausa sigaretta con accendino, grilli, testi trama, filmato Bolla (vedi HANDOFF.md).
-Resta: provare i suoni, gettoni doppi, Boss fight e Scontro finale, urlo; caricare su GitHub solo con sì (1 salvataggio non caricato).
+2026-12-18 · Fatto: suono di notte sul titolo, testi 4°, 5° gioco e finali; caricato su GitHub.
+Resta (domattina): gettoni doppi, Boss fight, Scontro finale, prova generale, urlo (vedi HANDOFF.md).

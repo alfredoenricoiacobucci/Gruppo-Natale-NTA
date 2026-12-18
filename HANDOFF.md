@@ -12,6 +12,12 @@
 - Persone estratte una alla volta; «+ Nome» fuori dalla griglia, in alto accanto al contatore; schermata squadre rifatta; angoli a 28; «Boss liberato»; quadratini su una riga.
 - Bolla bollente: dietro al titolo filmato YouTube `XyA5h6ADW7c` (bambino e palla blu; `corto/video.py`).
 
+## Ultima sessione (18/12, sera)
+- Titolo: al posto dei grilli c'è il suono di notte di Alfredo (dentro la pagina). Non ancora ascoltato.
+- Testi: 4° gioco ammorbidito, 5° con piccoli indizi, finali aprono con «trovano la posizione precisa del nascondiglio».
+- Domattina: gettoni doppi, Boss fight, Scontro finale, prova generale; chiedere se urlo e video finale sono per tutti o solo per chi vince.
+- Caricato su GitHub col sì di Alfredo (la sezione sotto sul «non caricato» è superata).
+
 ## GitHub
 - Repo **pubblica** (scelta di Alfredo, con nomi veri): https://github.com/alfredoenricoiacobucci/Gruppo-Natale-NTA
 - Su GitHub c'è solo fino a `382fa53`. Sul Mac c'è 1 salvataggio in più (`d27ce4d`): **non caricato**. Caricare solo col sì («aggiorna su git»).
