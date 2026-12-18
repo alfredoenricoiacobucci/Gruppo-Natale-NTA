@@ -1,2 +1,2 @@
-2026-12-18 · Titolo «glande», entrata più lunga con grilli in sottofondo, ingresso pausa, testi. Solo sul Mac.
-Resta: ascoltare i suoni, gettoni doppi, punti 8, 11, 12; GitHub solo con sì.
+2026-12-18 · Fatto: versione di Giulia + 3 tasti ovunque, pausa sigaretta con accendino, grilli, testi trama, filmato Bolla (vedi HANDOFF.md).
+Resta: provare i suoni, gettoni doppi, Boss fight e Scontro finale, urlo; caricare su GitHub solo con sì (1 salvataggio non caricato).
